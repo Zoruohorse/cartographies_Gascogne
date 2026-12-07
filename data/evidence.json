@@ -405,5 +405,137 @@
     "accessed_at": "2026-11-10",
     "location": "CRE, communication régulatoire",
     "certainty": "high"
+  },
+  {
+    "id": "evidence_gas_20261207_2",
+    "type": "documented_summary",
+    "text": "Reportage publié le 3 décembre. Loïc Lachartre (Geodis) explique deux ans de préparation logistique ; Jérôme Rieu défend les bénéfices économiques attendus de l'interconnexion. Sept transformateurs prévus ; trois encore à acheminer selon le reportage. TF1 attribue 500 tonnes au transformateur, contrairement à la lettre RTE (315 t par équipement) et au reportage Sud Ouest (environ 500 t pour le convoi). Aucun effet tarifaire individuel garanti.",
+    "source_id": "source_gas_20261207_2",
+    "source_status": "xlsx_et_reproduction_indexee",
+    "published_at": "2026-12-03",
+    "accessed_at": null,
+    "location": "Classeur ligne 2",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_gas_20261207_3",
+    "type": "documented_summary",
+    "text": "Jérôme Rieu présente les bénéfices du projet et explique qu'il n'aurait pas évité le blackout ibérique d'avril 2025, mais aurait potentiellement accéléré le rétablissement. Thierry Plouvier, président d'Hitachi Energy France, explique le dimensionnement des équipements pour deux liaisons de 1 GW. Fin de chantier envisagée été 2027, longue phase de tests puis service 2028 ; budget arrondi 3 Md€, capacité initiale 2,5 GW dans cet article, contre 2,8 GW dans la référence INELFE. Date du convoi citée : 24 novembre.",
+    "source_id": "source_gas_20261207_3",
+    "source_status": "texte_xlsx",
+    "published_at": null,
+    "accessed_at": null,
+    "location": "Classeur ligne 3",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_gas_20261207_4",
+    "type": "documented_summary",
+    "text": "Le reportage décrit un convoi le 24 novembre, équipement de 315 t et ensemble roulant d'environ 500 t, avec adaptation des infrastructures routières. Hitachi confie la logistique à Geodis ; Loïc Lachartre décrit le transport depuis Bad Honnef. Des agents de Vinci Autoroutes et gendarmes interviennent pour la circulation. D'autres livraisons attendues début 2027, pas réception des sept équipements constatée.",
+    "source_id": "source_gas_20261207_4",
+    "source_status": "texte_xlsx_date_indexee",
+    "published_at": "2026-11-25",
+    "accessed_at": null,
+    "location": "Classeur ligne 4",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_gas_20261207_5",
+    "type": "documented_summary",
+    "text": "Depuis l'été 2026 selon le résumé, six navires de Loctudy puis les chalutiers lorientais Carmalia et Annytia assurent des missions de surveillance. Leur armateur Clément Arrial explique l'intérêt d'un chiffre d'affaires garanti et d'une visibilité à quatre mois. Neuf navires prêts pour des missions futures selon l'article ; collaboration avec comités départementaux des pêches et dispersion entre ports pour limiter l'incidence sur les criées. Pas pouvoir de police, soutien de toute la filière ou montant contractuel établi. Date précise de publication non confirmée.",
+    "source_id": "source_gas_20261207_5",
+    "source_status": "resume_xlsx_et_reprise_Mer_et_Marine_indexee",
+    "published_at": null,
+    "accessed_at": null,
+    "location": "Classeur ligne 5",
+    "certainty": "medium"
+  },
+  {
+    "id": "evidence_gas_20261207_6",
+    "type": "documented_summary",
+    "text": "Le collectif annonce une décision attendue du Conseil d'État, critique l'argument de travaux presque achevés qu'il attribue à RTE, évoque des procédures au parquet de Bayonne et au TA de Bordeaux, ainsi qu'un rendez-vous prévu le 9 novembre avec la Cour des comptes européenne. Déclarations attribuées au collectif ; pas de décision nouvelle, tenue du rendez-vous, audit ouvert, constat de manquement ou acte de procédure supplémentaire vérifié. Référence aux protections en mer ordonnées par les juridictions de Bayonne et Pau : ne pas en déduire une interdiction générale du chantier.",
+    "source_id": "source_gas_20261207_6",
+    "source_status": "publication_sociale_reproduite_xlsx_non_reouverte",
+    "published_at": "2026-11-08",
+    "accessed_at": null,
+    "location": "Classeur ligne 6",
+    "certainty": "medium"
+  },
+  {
+    "id": "evidence_gas_20261207_7",
+    "type": "documented_summary",
+    "text": "Reprise d'Offshore Energy du 30 octobre et de l'annonce Red Eléctrica du 29 octobre déjà qualifiées : 70 % d'avancement global, 65 + 50 km en Biscaye, 13 km terrestres espagnols, montage électromécanique à Gatika. Les travaux en Gipuzkoa et France se poursuivent en 2027 ; la formulation « tous les câbles » ne porte que sur la section biscaïenne, pas toute la route maritime. Aucun nouveau taux d'avancement de novembre.",
+    "source_id": "source_gas_20261207_7",
+    "source_status": "texte_xlsx_reprise_Offshore_Energy",
+    "published_at": null,
+    "accessed_at": null,
+    "location": "Classeur ligne 7",
+    "certainty": "medium"
+  },
+  {
+    "id": "evidence_gas_20261207_rte",
+    "type": "documented_summary",
+    "text": "Sept transformateurs d'environ 315 t chacun ; convoi décrit dans la lettre à 386 t au total, différent du périmètre d'environ 500 t décrit par Sud Ouest. Deux livrés les 10 et 21 juillet. Les autres ont été reportés en raison du niveau exceptionnellement bas du Rhin ; reprogrammation annoncée entre novembre et fin janvier 2027, sous réserves. Stéphanie Pajot est responsable concertation, interlocutrice pour les convois. Date de document non imprimée, URL datée du 19 novembre ; pas de confirmation de toutes les livraisons prévues.",
+    "source_id": "source_gas_20261207_rte",
+    "source_status": "pdf_officiel_2_pages_relues",
+    "published_at": null,
+    "accessed_at": "2026-12-07",
+    "location": "Recherche documentaire complémentaire",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_gas_20261207_seignosse",
+    "type": "documented_summary",
+    "text": "La commune s'oppose au tracé et demande une alternative le long de l'A63 ; détaille ses recours contre DUP, autorisation environnementale et occupation temporaire. Recours contre autorisation environnementale le 19 janvier 2024, rejet le 11 juillet 2024 selon la commune, appel en août 2024, transfert de la CAA Bordeaux au Conseil d'État le 8 juillet 2025 ; clôture d'instruction annoncée le 10 novembre 2025. Aucun jugement ultérieur trouvé. La page relate aussi les requêtes de Capbreton et associations rejetées en juillet 2024. Date de dernière actualisation non précisée.",
+    "source_id": "source_gas_20261207_seignosse",
+    "source_status": "page_municipale_relue",
+    "published_at": null,
+    "accessed_at": "2026-12-07",
+    "location": "Recherche documentaire complémentaire",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_gas_20261207_ta",
+    "type": "documented_summary",
+    "text": "Jugement concernant la requête de Capbreton contre l'autorisation environnementale. Le texte indexé indique les arguments de la commune et de RTE sur le tracé et la procédure ; rejet rapporté par Seignosse. Ne pas inférer que Capbreton participe à un appel ultérieur sans acte propre.",
+    "source_id": "source_gas_20261207_ta",
+    "source_status": "decision_indexee",
+    "published_at": "2024-07-11",
+    "accessed_at": "2026-12-07",
+    "location": "Recherche documentaire complémentaire",
+    "certainty": "medium"
+  },
+  {
+    "id": "evidence_gas_20261207_cre",
+    "type": "documented_summary",
+    "text": "La CRE identifie deux requêtes de référé-suspension contre la DUP du 22 septembre 2023 : commune de Seignosse et, séparément, Fédération Sepanso Landes et Landes Aquitaine Environnement. Procédure distincte du contentieux environnemental et des plaintes contre X.",
+    "source_id": "source_gas_20261207_cre",
+    "source_status": "notice_juridique_indexee",
+    "published_at": null,
+    "accessed_at": "2026-12-07",
+    "location": "Recherche documentaire complémentaire",
+    "certainty": "medium"
+  },
+  {
+    "id": "evidence_gas_20261207_rte2025",
+    "type": "documented_summary",
+    "text": "RTE identifie Hitachi Energy / Vinci comme consortium des stations et FASSET pour câbles souterrains. Contrats historiques ; ne pas confondre Vinci (consortium des stations) et Vinci Autoroutes (gestion de circulation).",
+    "source_id": "source_0026",
+    "source_status": "source_officielle_deja_referencee_verifiee",
+    "published_at": "2025-05-16",
+    "accessed_at": "2026-12-07",
+    "location": "Recherche documentaire complémentaire",
+    "certainty": "high"
+  },
+  {
+    "id": "evidence_gas_20261207_inelfe",
+    "type": "documented_summary",
+    "text": "Page projet consultée : capacité 2 800 à 5 000 MW, deux liaisons 1 GW, calendrier affiché des stations distinct, dont Gatika jusqu'au T4 2028 et Cubnezais T1 2028. Ces dates ne sont pas nécessairement celles de l'exploitation ; RTE indique début 2028. Ne pas harmoniser arbitrairement.",
+    "source_id": "source_0018",
+    "source_status": "source_officielle_deja_referencee_verifiee",
+    "published_at": null,
+    "accessed_at": "2026-12-07",
+    "location": "Recherche documentaire complémentaire",
+    "certainty": "high"
   }
 ]

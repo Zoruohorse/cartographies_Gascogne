@@ -22,42 +22,46 @@
     "is_media": false
   },
   {
-    "id": "timeline_gas_entity_0002",
-    "actor_id": "entity_0002",
+    "id": "timeline_gas_entity_0053",
+    "actor_id": "entity_0053",
     "event_type": "first_documented_appearance",
-    "date": "2026-09-21",
+    "date": "2022-08-22",
     "date_precision": "day",
     "status": "confirmed",
     "scope": "direct",
-    "category": "porteurs",
-    "stance": "favorable",
+    "category": "context",
+    "stance": "opposed",
     "source_ids": [
-      "source_0014"
+      "source_0028"
     ],
     "evidence_ids": [
-      "evidence_gas_20261110_31"
+      "evidence_gas_20261110_22"
     ],
     "confidence": "medium",
     "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "Lors de la visite du 21 septembre 2026 sur le chantier à Gatika, Joan Groizard, Roberto García Merino, Mikel Jauregi et María Soledad Garmendia sont cités dans leurs fonctions institutionnelles respectives. Leur participation ne prouve aucune décision additionnelle d'autorisation.",
+    "summary": "L'avis du CNPN daté du 22 août 2022 était défavorable au dossier de dérogation espèces protégées examiné alors, en raison notamment d’insuffisances de choix du tracé, d’évaluation de biodiversité marine et de mesures ERC. Avis consultatif historique, antérieur aux autorisations obtenues en 2023.",
     "is_aggregate": false,
     "is_media": false
   },
   {
-    "id": "timeline_gas_entity_0003",
-    "actor_id": "entity_0003",
+    "id": "timeline_gas_entity_0068",
+    "actor_id": "entity_0068",
     "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
+    "date": "2022-08-22",
+    "date_precision": "day",
+    "status": "confirmed",
     "scope": "direct",
-    "category": "porteurs",
-    "stance": "favorable",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Date de première pièce attribuable non établie; acteur exclu du graphique.",
-    "summary": "INELFE, coentreprise 50/50 de RTE et Red Eléctrica pour le développement de l'interconnexion.",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_0028"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_22"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "L'avis du CNPN daté du 22 août 2022 était défavorable au dossier de dérogation espèces protégées examiné alors, en raison notamment d’insuffisances de choix du tracé, d’évaluation de biodiversité marine et de mesures ERC. Avis consultatif historique, antérieur aux autorisations obtenues en 2023.",
     "is_aggregate": false,
     "is_media": false
   },
@@ -80,474 +84,6 @@
     "confidence": "medium",
     "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
     "summary": "La CRE et la CNMC évaluent le coût prévisionnel 2023 à 2,85 Md€ avec une enveloppe pour risques de 250 M€, contre 1,75 Md€ prévu en 2017. Une subvention européenne de 578 M€ est distincte des prêts BEI.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0005",
-    "actor_id": "entity_0005",
-    "event_type": "first_documented_appearance",
-    "date": "2025-06-16",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "context",
-    "stance": "favorable",
-    "source_ids": [
-      "source_0015"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_02"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "La BEI annonce le 16 juin 2025 un soutien sous forme de prêts d’un montant engagé allant jusqu’à 1,6 Md€, avec premières tranches de 1,2 Md€ signées; cette dette ne constitue pas une subvention.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0006",
-    "actor_id": "entity_0006",
-    "event_type": "first_documented_appearance",
-    "date": "2025-05-16",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "context",
-    "stance": "unknown",
-    "source_ids": [
-      "source_0026"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_23"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "RTE présente en mai 2025 les premiers travaux de la station de Cubnezais; les sociétés NKT, Prysmian, le consortium FASSET et le consortium Hitachi Energy/Vinci sont présentés comme prestataires, distincts des co-maîtres d’ouvrage INELFE / RTE / Red Eléctrica.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0007",
-    "actor_id": "entity_0007",
-    "event_type": "first_documented_appearance",
-    "date": "2025-05-16",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "context",
-    "stance": "unknown",
-    "source_ids": [
-      "source_0026"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_23"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "RTE présente en mai 2025 les premiers travaux de la station de Cubnezais; les sociétés NKT, Prysmian, le consortium FASSET et le consortium Hitachi Energy/Vinci sont présentés comme prestataires, distincts des co-maîtres d’ouvrage INELFE / RTE / Red Eléctrica.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0008",
-    "actor_id": "entity_0008",
-    "event_type": "first_documented_appearance",
-    "date": "2026-06-10",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "context",
-    "stance": "unknown",
-    "source_ids": [
-      "source_0008"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_18"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "La CGT demande le retrait de navires de surveillance Van Laar participant au chantier, au motif d’allégations d'insuffisances de sécurité. Van Laar conteste les critiques et soutient que ses navires sont certifiés, inspectés et que son intervention est indirecte. Aucun manquement établi contradictoirement n’est démontré par cet article.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0009",
-    "actor_id": "entity_0009",
-    "event_type": "first_documented_appearance",
-    "date": "2025-04-27",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "opposants",
-    "stance": "opposed",
-    "source_ids": [
-      "source_0023"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_19"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "Paul Watson participe le 27 avril 2025 à une conférence organisée par Stop THT 40 à Seignosse. Lamya Essemlali, présentée comme présidente de Sea Shepherd France, critique dans cet événement une politique énergétique qui selon elle sacrifie le vivant. Ce fait ne suffit pas à qualifier la position officielle de l’ensemble des structures associées.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0010",
-    "actor_id": "entity_0010",
-    "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
-    "scope": "direct",
-    "category": "opposants",
-    "stance": "opposed",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Date de première pièce attribuable non établie; acteur exclu du graphique.",
-    "summary": "Landes Atlantique Environnement a demandé une enquête sur l'origine du nématode du pin; aucune causalité RTE démontrée.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0011",
-    "actor_id": "entity_0011",
-    "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
-    "scope": "direct",
-    "category": "opposants",
-    "stance": "opposed",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Date de première pièce attribuable non établie; acteur exclu du graphique.",
-    "summary": "SEPANSO 40 engagée dans des procédures administratives et critiques environnementales, notamment autour du nématode du pin et de l'interconnexion.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0013",
-    "actor_id": "entity_0013",
-    "event_type": "first_documented_appearance",
-    "date": "2025-04-27",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "opposants",
-    "stance": "neutral",
-    "source_ids": [
-      "source_0023"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_19"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "Paul Watson participe le 27 avril 2025 à une conférence organisée par Stop THT 40 à Seignosse. Lamya Essemlali, présentée comme présidente de Sea Shepherd France, critique dans cet événement une politique énergétique qui selon elle sacrifie le vivant. Ce fait ne suffit pas à qualifier la position officielle de l’ensemble des structures associées.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0014",
-    "actor_id": "entity_0014",
-    "event_type": "first_documented_appearance",
-    "date": "2026-06-10",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "opposants",
-    "stance": "unknown",
-    "source_ids": [
-      "source_0008"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_18"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "La CGT demande le retrait de navires de surveillance Van Laar participant au chantier, au motif d’allégations d'insuffisances de sécurité. Van Laar conteste les critiques et soutient que ses navires sont certifiés, inspectés et que son intervention est indirecte. Aucun manquement établi contradictoirement n’est démontré par cet article.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0015",
-    "actor_id": "entity_0015",
-    "event_type": "first_documented_appearance",
-    "date": "2025-10-23",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "opposants",
-    "stance": "opposed",
-    "source_ids": [
-      "source_0011"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_13"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "Selon le reportage de Vert du 23 octobre 2025, Stop THT 40 s'oppose au tracé retenu, dénonce les impacts sur les milieux landais et demande la suspension des travaux pour étudier des alternatives. Jérôme Rieu, représentant RTE, conteste le terme « écocide » et fait valoir les contraintes techniques du projet.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0016",
-    "actor_id": "entity_0016",
-    "event_type": "first_documented_appearance",
-    "date": "2025-04-27",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "opposants",
-    "stance": "opposed",
-    "source_ids": [
-      "source_0023"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_19"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "Paul Watson participe le 27 avril 2025 à une conférence organisée par Stop THT 40 à Seignosse. Lamya Essemlali, présentée comme présidente de Sea Shepherd France, critique dans cet événement une politique énergétique qui selon elle sacrifie le vivant. Ce fait ne suffit pas à qualifier la position officielle de l’ensemble des structures associées.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0018",
-    "actor_id": "entity_0018",
-    "event_type": "first_documented_appearance",
-    "date": "2025-04-27",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "opposants",
-    "stance": "neutral",
-    "source_ids": [
-      "source_0023"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_19"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "Paul Watson participe le 27 avril 2025 à une conférence organisée par Stop THT 40 à Seignosse. Lamya Essemlali, présentée comme présidente de Sea Shepherd France, critique dans cet événement une politique énergétique qui selon elle sacrifie le vivant. Ce fait ne suffit pas à qualifier la position officielle de l’ensemble des structures associées.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0020",
-    "actor_id": "entity_0020",
-    "event_type": "first_documented_appearance",
-    "date": "2026-06-10",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "opposants",
-    "stance": "unknown",
-    "source_ids": [
-      "source_0008"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_18"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "La CGT demande le retrait de navires de surveillance Van Laar participant au chantier, au motif d’allégations d'insuffisances de sécurité. Van Laar conteste les critiques et soutient que ses navires sont certifiés, inspectés et que son intervention est indirecte. Aucun manquement établi contradictoirement n’est démontré par cet article.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0021",
-    "actor_id": "entity_0021",
-    "event_type": "first_documented_appearance",
-    "date": "2026-06-10",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "context",
-    "stance": "unknown",
-    "source_ids": [
-      "source_0008"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_18"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "La CGT demande le retrait de navires de surveillance Van Laar participant au chantier, au motif d’allégations d'insuffisances de sécurité. Van Laar conteste les critiques et soutient que ses navires sont certifiés, inspectés et que son intervention est indirecte. Aucun manquement établi contradictoirement n’est démontré par cet article.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0024",
-    "actor_id": "entity_0024",
-    "event_type": "first_documented_appearance",
-    "date": "2026-06-10",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "context",
-    "stance": "unknown",
-    "source_ids": [
-      "source_0008"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_18"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "La CGT demande le retrait de navires de surveillance Van Laar participant au chantier, au motif d’allégations d'insuffisances de sécurité. Van Laar conteste les critiques et soutient que ses navires sont certifiés, inspectés et que son intervention est indirecte. Aucun manquement établi contradictoirement n’est démontré par cet article.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0026",
-    "actor_id": "entity_0026",
-    "event_type": "first_documented_appearance",
-    "date": "2026-06-05",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "context",
-    "stance": "unknown",
-    "source_ids": [
-      "source_0019"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_17"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "Le 5 juin 2026, le préfet des Landes préside la 5e réunion du comité de suivi environnemental, réunissant administrations, élus et représentants associatifs. Il annonce des contrôles en mer sur les mesures de protection des mammifères marins, avec des observateurs embarqués.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0029",
-    "actor_id": "entity_0029",
-    "event_type": "first_documented_appearance",
-    "date": "2025-10-23",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "porteurs",
-    "stance": "unknown",
-    "source_ids": [
-      "source_0011"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_25"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "Jérôme Rieu est cité par Vert comme délégué régional Sud-Ouest de RTE en octobre 2025 et répond publiquement aux critiques formulées par Stop THT 40 sur le tracé landais.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0031",
-    "actor_id": "entity_0031",
-    "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
-    "scope": "direct",
-    "category": "porteurs",
-    "stance": "unknown",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Date de première pièce attribuable non établie; acteur exclu du graphique.",
-    "summary": "Ludivine Mellier, directrice du programme interconnexions chez RTE dans la présentation institutionnelle du projet.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0033",
-    "actor_id": "entity_0033",
-    "event_type": "first_documented_appearance",
-    "date": "2025-05-16",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "porteurs",
-    "stance": "favorable",
-    "source_ids": [
-      "source_0026"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_26"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "En mai 2025, Xavier Piechaczyk, alors président du directoire de RTE, défend publiquement les bénéfices de l’interconnexion, en présence de Roberto García Merino, dirigeant de Redeia, lors de la première pierre de la station de Cubnezais.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0034",
-    "actor_id": "entity_0034",
-    "event_type": "first_documented_appearance",
-    "date": null,
-    "date_precision": "unknown",
-    "status": "undated",
-    "scope": "direct",
-    "category": "porteurs",
-    "stance": "unknown",
-    "source_ids": [],
-    "evidence_ids": [],
-    "confidence": "low",
-    "date_basis": "Date de première pièce attribuable non établie; acteur exclu du graphique.",
-    "summary": "Ramon Granadino Goenechea, directeur de la planification et des installations chez Red Eléctrica, interrogé dans la présentation RTE.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0052",
-    "actor_id": "entity_0052",
-    "event_type": "first_documented_appearance",
-    "date": "2026-06-05",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "context",
-    "stance": "unknown",
-    "source_ids": [
-      "source_0019"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_27"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "Le préfet des Landes Gilles Clavreul préside en juin 2026 le comité de suivi environnemental et appelle au dialogue territorial. Ce suivi institutionnel ne démontre pas un engagement partisan du préfet en faveur du tracé.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0053",
-    "actor_id": "entity_0053",
-    "event_type": "first_documented_appearance",
-    "date": "2022-08-22",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "context",
-    "stance": "opposed",
-    "source_ids": [
-      "source_0028"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_22"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "L'avis du CNPN daté du 22 août 2022 était défavorable au dossier de dérogation espèces protégées examiné alors, en raison notamment d’insuffisances de choix du tracé, d’évaluation de biodiversité marine et de mesures ERC. Avis consultatif historique, antérieur aux autorisations obtenues en 2023.",
     "is_aggregate": false,
     "is_media": false
   },
@@ -596,6 +132,30 @@
     "is_media": false
   },
   {
+    "id": "timeline_gas_20261207_seignosse",
+    "actor_id": "entity_gas_20261207_seignosse",
+    "event_type": "first_documented_appearance",
+    "date": "2023-11-21",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "opposants",
+    "stance": "opposed",
+    "source_ids": [
+      "source_gas_20261207_seignosse",
+      "source_gas_20261207_cre"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_seignosse",
+      "evidence_gas_20261207_cre"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "La commune rejette le tracé landais retenu et demande une alternative A63. Recours contre DUP et autorisation environnementale dès 2023–2024 ; appel environnemental transmis au Conseil d'État le 8 juillet 2025. Pas de résultat ultérieur établi.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
     "id": "timeline_gas_entity_0056",
     "actor_id": "entity_0056",
     "event_type": "first_documented_appearance",
@@ -604,7 +164,7 @@
     "status": "confirmed",
     "scope": "direct",
     "category": "opposants",
-    "stance": "unknown",
+    "stance": "opposed",
     "source_ids": [
       "source_0024"
     ],
@@ -640,6 +200,390 @@
     "is_media": false
   },
   {
+    "id": "timeline_gas_20261207_capbreton",
+    "actor_id": "entity_gas_20261207_capbreton",
+    "event_type": "first_documented_appearance",
+    "date": "2024-07-11",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "opposants",
+    "stance": "opposed",
+    "source_ids": [
+      "source_gas_20261207_ta",
+      "source_gas_20261207_seignosse"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_ta",
+      "evidence_gas_20261207_seignosse"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "Requête contre l'autorisation environnementale documentée dans le jugement du 11 juillet 2024 ; rejet selon la page municipale de Seignosse. Aucun appel de Capbreton confirmé dans ce lot.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_ta_bordeaux",
+    "actor_id": "entity_gas_20261207_ta_bordeaux",
+    "event_type": "first_documented_appearance",
+    "date": "2024-07-11",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_ta",
+      "source_gas_20261207_seignosse"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_ta",
+      "evidence_gas_20261207_seignosse"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "Juridiction ayant jugé des recours contre les autorisations du projet le 11 juillet 2024 ; aucune opinion politique imputée.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0009",
+    "actor_id": "entity_0009",
+    "event_type": "first_documented_appearance",
+    "date": "2025-04-27",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "opposants",
+    "stance": "opposed",
+    "source_ids": [
+      "source_0023"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_19"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "Paul Watson participe le 27 avril 2025 à une conférence organisée par Stop THT 40 à Seignosse. Lamya Essemlali, présentée comme présidente de Sea Shepherd France, critique dans cet événement une politique énergétique qui selon elle sacrifie le vivant. Ce fait ne suffit pas à qualifier la position officielle de l’ensemble des structures associées.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0013",
+    "actor_id": "entity_0013",
+    "event_type": "first_documented_appearance",
+    "date": "2025-04-27",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "opposants",
+    "stance": "neutral",
+    "source_ids": [
+      "source_0023"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_19"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "Paul Watson participe le 27 avril 2025 à une conférence organisée par Stop THT 40 à Seignosse. Lamya Essemlali, présentée comme présidente de Sea Shepherd France, critique dans cet événement une politique énergétique qui selon elle sacrifie le vivant. Ce fait ne suffit pas à qualifier la position officielle de l’ensemble des structures associées.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0016",
+    "actor_id": "entity_0016",
+    "event_type": "first_documented_appearance",
+    "date": "2025-04-27",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "opposants",
+    "stance": "opposed",
+    "source_ids": [
+      "source_0023"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_19"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "Paul Watson participe le 27 avril 2025 à une conférence organisée par Stop THT 40 à Seignosse. Lamya Essemlali, présentée comme présidente de Sea Shepherd France, critique dans cet événement une politique énergétique qui selon elle sacrifie le vivant. Ce fait ne suffit pas à qualifier la position officielle de l’ensemble des structures associées.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0018",
+    "actor_id": "entity_0018",
+    "event_type": "first_documented_appearance",
+    "date": "2025-04-27",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "opposants",
+    "stance": "neutral",
+    "source_ids": [
+      "source_0023"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_19"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "Paul Watson participe le 27 avril 2025 à une conférence organisée par Stop THT 40 à Seignosse. Lamya Essemlali, présentée comme présidente de Sea Shepherd France, critique dans cet événement une politique énergétique qui selon elle sacrifie le vivant. Ce fait ne suffit pas à qualifier la position officielle de l’ensemble des structures associées.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0006",
+    "actor_id": "entity_0006",
+    "event_type": "first_documented_appearance",
+    "date": "2025-05-16",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_0026"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_23"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "RTE présente en mai 2025 les premiers travaux de la station de Cubnezais; les sociétés NKT, Prysmian, le consortium FASSET et le consortium Hitachi Energy/Vinci sont présentés comme prestataires, distincts des co-maîtres d’ouvrage INELFE / RTE / Red Eléctrica.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0007",
+    "actor_id": "entity_0007",
+    "event_type": "first_documented_appearance",
+    "date": "2025-05-16",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_0026"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_23"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "RTE présente en mai 2025 les premiers travaux de la station de Cubnezais; les sociétés NKT, Prysmian, le consortium FASSET et le consortium Hitachi Energy/Vinci sont présentés comme prestataires, distincts des co-maîtres d’ouvrage INELFE / RTE / Red Eléctrica.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0033",
+    "actor_id": "entity_0033",
+    "event_type": "first_documented_appearance",
+    "date": "2025-05-16",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "favorable",
+    "source_ids": [
+      "source_0026"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_26"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "En mai 2025, Xavier Piechaczyk, alors président du directoire de RTE, défend publiquement les bénéfices de l’interconnexion, en présence de Roberto García Merino, dirigeant de Redeia, lors de la première pierre de la station de Cubnezais.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0072",
+    "actor_id": "entity_0072",
+    "event_type": "first_documented_appearance",
+    "date": "2025-05-16",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "unknown",
+    "source_ids": [
+      "source_0026"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_26"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "En mai 2025, Xavier Piechaczyk, alors président du directoire de RTE, défend publiquement les bénéfices de l’interconnexion, en présence de Roberto García Merino, dirigeant de Redeia, lors de la première pierre de la station de Cubnezais.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_fasset",
+    "actor_id": "entity_gas_20261207_fasset",
+    "event_type": "first_documented_appearance",
+    "date": "2025-05-16",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "unknown",
+    "source_ids": [
+      "source_0026"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_rte2025"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "Consortium chargé de l'installation des câbles souterrains selon RTE le 16 mai 2025 ; aucune position propre sur le tracé.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_hitachi",
+    "actor_id": "entity_gas_20261207_hitachi",
+    "event_type": "first_documented_appearance",
+    "date": "2025-05-16",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_3",
+      "source_gas_20261207_4",
+      "source_gas_20261207_rte",
+      "source_0026"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_3",
+      "evidence_gas_20261207_4",
+      "evidence_gas_20261207_rte",
+      "evidence_gas_20261207_rte2025"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "Membre du consortium Hitachi Energy / Vinci chargé des stations selon RTE en mai 2025 ; fabrique les transformateurs de Cubnezais. Aucun soutien autonome au tracé déduit du contrat.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_vinci",
+    "actor_id": "entity_gas_20261207_vinci",
+    "event_type": "first_documented_appearance",
+    "date": "2025-05-16",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "unknown",
+    "source_ids": [
+      "source_0026"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_rte2025"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "Membre du consortium Hitachi Energy / Vinci pour stations de conversion selon RTE ; distinct de Vinci Autoroutes.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0005",
+    "actor_id": "entity_0005",
+    "event_type": "first_documented_appearance",
+    "date": "2025-06-16",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "context",
+    "stance": "favorable",
+    "source_ids": [
+      "source_0015"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_02"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "La BEI annonce le 16 juin 2025 un soutien sous forme de prêts d’un montant engagé allant jusqu’à 1,6 Md€, avec premières tranches de 1,2 Md€ signées; cette dette ne constitue pas une subvention.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_caa_bordeaux",
+    "actor_id": "entity_gas_20261207_caa_bordeaux",
+    "event_type": "first_documented_appearance",
+    "date": "2025-07-08",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_seignosse"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_seignosse"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "Selon Seignosse, transmet le dossier d'appel environnemental au Conseil d'État par ordonnance le 8 juillet 2025 ; pas de décision au fond déduite.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0015",
+    "actor_id": "entity_0015",
+    "event_type": "first_documented_appearance",
+    "date": "2025-10-23",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "opposants",
+    "stance": "opposed",
+    "source_ids": [
+      "source_0011"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_13"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "Selon le reportage de Vert du 23 octobre 2025, Stop THT 40 s'oppose au tracé retenu, dénonce les impacts sur les milieux landais et demande la suspension des travaux pour étudier des alternatives. Jérôme Rieu, représentant RTE, conteste le terme « écocide » et fait valoir les contraintes techniques du projet.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0029",
+    "actor_id": "entity_0029",
+    "event_type": "first_documented_appearance",
+    "date": "2025-10-23",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "favorable",
+    "source_ids": [
+      "source_0011"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_25"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "Jérôme Rieu est cité par Vert comme délégué régional Sud-Ouest de RTE en octobre 2025 et répond publiquement aux critiques formulées par Stop THT 40 sur le tracé landais.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
     "id": "timeline_gas_entity_0063",
     "actor_id": "entity_0063",
     "event_type": "first_documented_appearance",
@@ -658,6 +602,50 @@
     "confidence": "medium",
     "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
     "summary": "Une baleine à bec de Cuvier d’environ 3,50 m est morte après échouage à Capbreton le 28 mai 2026. La préfecture annonce l’intervention de l’observatoire Pelagis et des analyses pour rechercher les causes, sans établir à ce stade un lien avec les opérations de pose des câbles.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0026",
+    "actor_id": "entity_0026",
+    "event_type": "first_documented_appearance",
+    "date": "2026-06-05",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_0019"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_17"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "Le 5 juin 2026, le préfet des Landes préside la 5e réunion du comité de suivi environnemental, réunissant administrations, élus et représentants associatifs. Il annonce des contrôles en mer sur les mesures de protection des mammifères marins, avec des observateurs embarqués.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0052",
+    "actor_id": "entity_0052",
+    "event_type": "first_documented_appearance",
+    "date": "2026-06-05",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_0019"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_27"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "Le préfet des Landes Gilles Clavreul préside en juin 2026 le comité de suivi environnemental et appelle au dialogue territorial. Ce suivi institutionnel ne démontre pas un engagement partisan du préfet en faveur du tracé.",
     "is_aggregate": false,
     "is_media": false
   },
@@ -750,46 +738,134 @@
     "is_media": false
   },
   {
-    "id": "timeline_gas_entity_0068",
-    "actor_id": "entity_0068",
+    "id": "timeline_gas_entity_0008",
+    "actor_id": "entity_0008",
     "event_type": "first_documented_appearance",
-    "date": "2022-08-22",
+    "date": "2026-06-10",
     "date_precision": "day",
     "status": "confirmed",
     "scope": "direct",
     "category": "context",
     "stance": "unknown",
     "source_ids": [
-      "source_0028"
+      "source_0008"
     ],
     "evidence_ids": [
-      "evidence_gas_20261110_22"
+      "evidence_gas_20261110_18"
     ],
     "confidence": "medium",
     "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "L'avis du CNPN daté du 22 août 2022 était défavorable au dossier de dérogation espèces protégées examiné alors, en raison notamment d’insuffisances de choix du tracé, d’évaluation de biodiversité marine et de mesures ERC. Avis consultatif historique, antérieur aux autorisations obtenues en 2023.",
+    "summary": "La CGT demande le retrait de navires de surveillance Van Laar participant au chantier, au motif d’allégations d'insuffisances de sécurité. Van Laar conteste les critiques et soutient que ses navires sont certifiés, inspectés et que son intervention est indirecte. Aucun manquement établi contradictoirement n’est démontré par cet article.",
     "is_aggregate": false,
     "is_media": false
   },
   {
-    "id": "timeline_gas_entity_0070",
-    "actor_id": "entity_0070",
+    "id": "timeline_gas_entity_0014",
+    "actor_id": "entity_0014",
     "event_type": "first_documented_appearance",
-    "date": "2026-10-29",
+    "date": "2026-06-10",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "opposants",
+    "stance": "unknown",
+    "source_ids": [
+      "source_0008"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_18"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "La CGT demande le retrait de navires de surveillance Van Laar participant au chantier, au motif d’allégations d'insuffisances de sécurité. Van Laar conteste les critiques et soutient que ses navires sont certifiés, inspectés et que son intervention est indirecte. Aucun manquement établi contradictoirement n’est démontré par cet article.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0020",
+    "actor_id": "entity_0020",
+    "event_type": "first_documented_appearance",
+    "date": "2026-06-10",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "opposants",
+    "stance": "unknown",
+    "source_ids": [
+      "source_0008"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_18"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "La CGT demande le retrait de navires de surveillance Van Laar participant au chantier, au motif d’allégations d'insuffisances de sécurité. Van Laar conteste les critiques et soutient que ses navires sont certifiés, inspectés et que son intervention est indirecte. Aucun manquement établi contradictoirement n’est démontré par cet article.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0021",
+    "actor_id": "entity_0021",
+    "event_type": "first_documented_appearance",
+    "date": "2026-06-10",
     "date_precision": "day",
     "status": "confirmed",
     "scope": "direct",
     "category": "context",
     "stance": "unknown",
     "source_ids": [
-      "source_0013"
+      "source_0008"
     ],
     "evidence_ids": [
-      "evidence_gas_20261110_30"
+      "evidence_gas_20261110_18"
     ],
     "confidence": "medium",
     "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "Le communiqué espagnol du 29 octobre décrit la collaboration du gestionnaire Red Eléctrica avec le centre spécialisé AZTI pour des programmes de suivi écologique marin et de protection des mammifères marins et des poissons.",
+    "summary": "La CGT demande le retrait de navires de surveillance Van Laar participant au chantier, au motif d’allégations d'insuffisances de sécurité. Van Laar conteste les critiques et soutient que ses navires sont certifiés, inspectés et que son intervention est indirecte. Aucun manquement établi contradictoirement n’est démontré par cet article.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0024",
+    "actor_id": "entity_0024",
+    "event_type": "first_documented_appearance",
+    "date": "2026-06-10",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_0008"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_18"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "La CGT demande le retrait de navires de surveillance Van Laar participant au chantier, au motif d’allégations d'insuffisances de sécurité. Van Laar conteste les critiques et soutient que ses navires sont certifiés, inspectés et que son intervention est indirecte. Aucun manquement établi contradictoirement n’est démontré par cet article.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0002",
+    "actor_id": "entity_0002",
+    "event_type": "first_documented_appearance",
+    "date": "2026-09-21",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "favorable",
+    "source_ids": [
+      "source_0014"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_31"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "Lors de la visite du 21 septembre 2026 sur le chantier à Gatika, Joan Groizard, Roberto García Merino, Mikel Jauregi et María Soledad Garmendia sont cités dans leurs fonctions institutionnelles respectives. Leur participation ne prouve aucune décision additionnelle d'autorisation.",
     "is_aggregate": false,
     "is_media": false
   },
@@ -812,28 +888,6 @@
     "confidence": "medium",
     "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
     "summary": "Lors de la visite du 21 septembre 2026 sur le chantier à Gatika, Joan Groizard, Roberto García Merino, Mikel Jauregi et María Soledad Garmendia sont cités dans leurs fonctions institutionnelles respectives. Leur participation ne prouve aucune décision additionnelle d'autorisation.",
-    "is_aggregate": false,
-    "is_media": false
-  },
-  {
-    "id": "timeline_gas_entity_0072",
-    "actor_id": "entity_0072",
-    "event_type": "first_documented_appearance",
-    "date": "2025-05-16",
-    "date_precision": "day",
-    "status": "confirmed",
-    "scope": "direct",
-    "category": "porteurs",
-    "stance": "unknown",
-    "source_ids": [
-      "source_0026"
-    ],
-    "evidence_ids": [
-      "evidence_gas_20261110_26"
-    ],
-    "confidence": "medium",
-    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
-    "summary": "En mai 2025, Xavier Piechaczyk, alors président du directoire de RTE, défend publiquement les bénéfices de l’interconnexion, en présence de Roberto García Merino, dirigeant de Redeia, lors de la première pierre de la station de Cubnezais.",
     "is_aggregate": false,
     "is_media": false
   },
@@ -900,6 +954,366 @@
     "confidence": "medium",
     "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
     "summary": "3CS indique avoir modélisé la mise à la terre et les cheminements de câbles dans les bâtiments de la station de conversion de Cubnezais. Il s'agit d'une prestation technique identifiée par la société, non de la maîtrise d'ouvrage.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0070",
+    "actor_id": "entity_0070",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-29",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_0013"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261110_30"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première pièce datée retrouvée dans le corpus qualifié, pas première intervention historique avérée.",
+    "summary": "Le communiqué espagnol du 29 octobre décrit la collaboration du gestionnaire Red Eléctrica avec le centre spécialisé AZTI pour des programmes de suivi écologique marin et de protection des mammifères marins et des poissons.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_cour_europe",
+    "actor_id": "entity_gas_20261207_cour_europe",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-08",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "context",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_6"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_6"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "Stop THT 40 annonce le 8 novembre un rendez-vous pour le lendemain. Tenue, ouverture d'audit ou prise de position non confirmées.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_parquet_bayonne",
+    "actor_id": "entity_gas_20261207_parquet_bayonne",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-08",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "context",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_6"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_6"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "Procédures évoquées par Stop THT 40 le 8 novembre 2026 ; nature, numéro et suite non confirmés indépendamment.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_vinci_autoroutes",
+    "actor_id": "entity_gas_20261207_vinci_autoroutes",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-24",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_4"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_4"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "Agents cités dans le reportage Sud Ouest pour l'encadrement de la circulation lors du convoi du 24 novembre. Pas d'avis sur le tracé.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_geodis",
+    "actor_id": "entity_gas_20261207_geodis",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-25",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_2",
+      "source_gas_20261207_4"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_2",
+      "evidence_gas_20261207_4"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "Prestataire chargé par Hitachi de l'acheminement des transformateurs ; deux ans de préparation selon les reportages. Pas de position sur le tracé déduite.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_lachartre",
+    "actor_id": "entity_gas_20261207_lachartre",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-25",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_2",
+      "source_gas_20261207_4"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_2",
+      "evidence_gas_20261207_4"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "Directeur des projets logistiques de Geodis ; décrit les contraintes techniques et préparation du transport.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_plouvier",
+    "actor_id": "entity_gas_20261207_plouvier",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-25",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_3",
+      "source_gas_20261207_4"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_3",
+      "evidence_gas_20261207_4"
+    ],
+    "confidence": "high",
+    "date_basis": "Date explicite de l'acte, de la publication ou de l'événement ; première occurrence documentée dans ce corpus, non première implication historique.",
+    "summary": "Président d'Hitachi Energy France selon Sud Ouest ; explique le dimensionnement de deux liaisons de 1 GW et les contraintes de transport. Pas de position politique indépendante.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0003",
+    "actor_id": "entity_0003",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "favorable",
+    "source_ids": [],
+    "evidence_ids": [],
+    "confidence": "low",
+    "date_basis": "Date de première pièce attribuable non établie; acteur exclu du graphique.",
+    "summary": "INELFE, coentreprise 50/50 de RTE et Red Eléctrica pour le développement de l'interconnexion.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0010",
+    "actor_id": "entity_0010",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "opposants",
+    "stance": "opposed",
+    "source_ids": [],
+    "evidence_ids": [],
+    "confidence": "low",
+    "date_basis": "Date de première pièce attribuable non établie; acteur exclu du graphique.",
+    "summary": "Landes Atlantique Environnement a demandé une enquête sur l'origine du nématode du pin; aucune causalité RTE démontrée.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0011",
+    "actor_id": "entity_0011",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "opposants",
+    "stance": "opposed",
+    "source_ids": [],
+    "evidence_ids": [],
+    "confidence": "low",
+    "date_basis": "Date de première pièce attribuable non établie; acteur exclu du graphique.",
+    "summary": "SEPANSO 40 engagée dans des procédures administratives et critiques environnementales, notamment autour du nématode du pin et de l'interconnexion.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0031",
+    "actor_id": "entity_0031",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "unknown",
+    "source_ids": [],
+    "evidence_ids": [],
+    "confidence": "low",
+    "date_basis": "Date de première pièce attribuable non établie; acteur exclu du graphique.",
+    "summary": "Ludivine Mellier, directrice du programme interconnexions chez RTE dans la présentation institutionnelle du projet.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_entity_0034",
+    "actor_id": "entity_0034",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "unknown",
+    "source_ids": [],
+    "evidence_ids": [],
+    "confidence": "low",
+    "date_basis": "Date de première pièce attribuable non établie; acteur exclu du graphique.",
+    "summary": "Ramon Granadino Goenechea, directeur de la planification et des installations chez Red Eléctrica, interrogé dans la présentation RTE.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_annytia",
+    "actor_id": "entity_gas_20261207_annytia",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "context",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_5"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_5"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date exacte non confirmée, collecte non utilisée.",
+    "summary": "Chalutier lorientais affrété pour des missions de surveillance du chantier selon Le Télégramme ; actif opérationnel, pas opinion politique.",
+    "is_aggregate": true,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_arrial",
+    "actor_id": "entity_gas_20261207_arrial",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_5"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_5"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date exacte non confirmée, collecte non utilisée.",
+    "summary": "Armateur des chalutiers Carmalia et Annytia ; décrit les bénéfices économiques de la diversification vers la surveillance maritime. Avis global sur l'interconnexion non établi.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_carmalia",
+    "actor_id": "entity_gas_20261207_carmalia",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "context",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_5"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_5"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date exacte non confirmée, collecte non utilisée.",
+    "summary": "Chalutier lorientais affrété pour des missions de surveillance du chantier selon Le Télégramme ; actif opérationnel, pas opinion politique.",
+    "is_aggregate": true,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_comites_peches",
+    "actor_id": "entity_gas_20261207_comites_peches",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "context",
+    "category": "context",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_5"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_5"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date exacte non confirmée, collecte non utilisée.",
+    "summary": "Organisations citées dans le résumé du Télégramme comme partenaires de l'organisation des missions ; comités exacts non identifiés, pas position collective sur le projet.",
+    "is_aggregate": true,
+    "is_media": false
+  },
+  {
+    "id": "timeline_gas_20261207_pajot",
+    "actor_id": "entity_gas_20261207_pajot",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "porteurs",
+    "stance": "unknown",
+    "source_ids": [
+      "source_gas_20261207_rte"
+    ],
+    "evidence_ids": [
+      "evidence_gas_20261207_rte"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date exacte non confirmée, collecte non utilisée.",
+    "summary": "Responsable concertation RTE et interlocutrice des riverains pour les convois ; lettre diffusée en novembre 2026, date exacte de publication non confirmée.",
     "is_aggregate": false,
     "is_media": false
   }

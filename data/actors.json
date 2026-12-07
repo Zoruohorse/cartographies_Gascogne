@@ -4,7 +4,7 @@
     "type": "project",
     "name": "Interconnexion France–Espagne par le Golfe de Gascogne",
     "short_name": "Interconnexion France–Espagne",
-    "description": "Double liaison HVDC 2 × 1 000 MW sur environ 400 km, de Cubnezais à Gatika, mise en service visée début 2028; travaux annoncés à 70 % au 29 octobre 2026.",
+    "description": "Interconnexion HVDC 2 × 1 000 MW entre Cubnezais et Gatika. Avancement 70 % annoncé le 29 octobre ; équipement de Cubnezais et surveillance maritime en cours. Contentieux persistants, aucune nouvelle décision du Conseil d'État retrouvée au 7 décembre.",
     "roles": [
       {
         "label": "Projet central"
@@ -13,7 +13,7 @@
     "categories": [
       "project"
     ],
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-07",
     "evidence_ids": [
       "evidence_gas_20261110_01",
       "evidence_gas_20261110_03",
@@ -30,7 +30,13 @@
       "evidence_gas_20261110_26",
       "evidence_gas_20261110_22",
       "evidence_gas_20261110_21",
-      "evidence_gas_20261110_20"
+      "evidence_gas_20261110_20",
+      "evidence_gas_20261207_2",
+      "evidence_gas_20261207_3",
+      "evidence_gas_20261207_5",
+      "evidence_gas_20261207_6",
+      "evidence_gas_20261207_rte",
+      "evidence_gas_20261207_inelfe"
     ]
   },
   {
@@ -38,7 +44,7 @@
     "type": "entity",
     "name": "RTE",
     "short_name": "RTE",
-    "description": "Gestionnaire français du réseau de transport, copropriétaire à 50 % d'INELFE, responsable de travaux terrestres et maritimes côté français.",
+    "description": "RTE, coporteur français, poursuit l'équipement de Cubnezais et les travaux terrestres et maritimes. Sept transformateurs de 315 t prévus ; deux livrés en juillet, autres convois reprogrammés après niveau bas du Rhin. Mise en service annoncée début 2028, sous réserve essais ; divergences de calendrier avec la page INELFE à vérifier.",
     "roles": [
       {
         "label": "Porteur / acteur du projet"
@@ -47,13 +53,18 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-07",
     "evidence_ids": [
       "evidence_gas_20261110_01",
       "evidence_gas_20261110_25",
       "evidence_gas_20261110_24",
       "evidence_gas_20261110_26",
-      "evidence_gas_20261110_22"
+      "evidence_gas_20261110_22",
+      "evidence_gas_20261207_2",
+      "evidence_gas_20261207_3",
+      "evidence_gas_20261207_4",
+      "evidence_gas_20261207_rte",
+      "evidence_gas_20261207_inelfe"
     ]
   },
   {
@@ -61,7 +72,7 @@
     "type": "entity",
     "name": "Red Eléctrica",
     "short_name": "Red Eléctrica",
-    "description": "Gestionnaire espagnol Red Eléctrica, filiale de Redeia et copropriétaire d'INELFE; a annoncé 70 % d'avancement global le 29 octobre 2026.",
+    "description": "Red Eléctrica coporte le projet ; 70 % d'avancement global annoncé le 29 octobre, deux campagnes biscaïennes 65 + 50 km achevées, 13 km terrestres en cours. Reprise IndexBox sans actualisation du taux.",
     "roles": [
       {
         "label": "Porteur / acteur du projet"
@@ -70,10 +81,12 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-07",
     "evidence_ids": [
       "evidence_gas_20261110_01",
-      "evidence_gas_20261110_24"
+      "evidence_gas_20261110_24",
+      "evidence_gas_20261207_7",
+      "evidence_gas_20261207_inelfe"
     ]
   },
   {
@@ -81,7 +94,7 @@
     "type": "entity",
     "name": "Inelfe",
     "short_name": "Inelfe",
-    "description": "INELFE, coentreprise 50/50 de RTE et Red Eléctrica pour le développement de l'interconnexion.",
+    "description": "INELFE, coentreprise RTE–Red Eléctrica, pilote le projet. Hitachi Energy / Vinci pour stations, FASSET pour câbles terrestres, NKT et Prysmian pour câbles marins. Deux liaisons de 1 GW ; calendrier des stations à distinguer de l'exploitation.",
     "roles": [
       {
         "label": "Porteur / acteur du projet"
@@ -90,9 +103,12 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-07",
     "evidence_ids": [
-      "evidence_gas_20261110_01"
+      "evidence_gas_20261110_01",
+      "evidence_gas_20261207_rte2025",
+      "evidence_gas_20261207_inelfe",
+      "evidence_gas_20261207_7"
     ]
   },
   {
@@ -197,7 +213,7 @@
     "type": "entity",
     "name": "StopTHT40",
     "short_name": "StopTHT40",
-    "description": "Collectif Stop THT 40 opposé au tracé terrestre landais actuellement retenu, demandant de réexaminer les alternatives. Sa mobilisation a continué en 2026.",
+    "description": "Stop THT 40 maintient son opposition au tracé. Le 8 novembre, le collectif déclare attendre une décision du Conseil d'État et poursuivre ses démarches devant le parquet de Bayonne et le TA de Bordeaux. Rendez-vous Cour des comptes européenne annoncé pour le 9 novembre ; tenue et ouverture d'enquête non établies. Critique attribuée au collectif, pas constat juridictionnel.",
     "roles": [
       {
         "label": "Opposant / critique"
@@ -206,11 +222,12 @@
     "categories": [
       "opposants"
     ],
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-07",
     "evidence_ids": [
       "evidence_gas_20261110_13",
       "evidence_gas_20261110_34",
-      "evidence_gas_20261110_19"
+      "evidence_gas_20261110_19",
+      "evidence_gas_20261207_6"
     ]
   },
   {
@@ -237,7 +254,7 @@
     "type": "entity",
     "name": "SEPANSO 40",
     "short_name": "SEPANSO 40",
-    "description": "SEPANSO 40 engagée dans des procédures administratives et critiques environnementales, notamment autour du nématode du pin et de l'interconnexion.",
+    "description": "SEPANSO Landes : démarches contentieuses contre le tracé, notamment référé contre DUP avec Landes Aquitaine Environnement identifié par la CRE ; plainte et nématode distincts, pas causalité démontrée.",
     "roles": [
       {
         "label": "Opposant / critique"
@@ -246,9 +263,10 @@
     "categories": [
       "opposants"
     ],
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-07",
     "evidence_ids": [
-      "evidence_gas_20261110_14"
+      "evidence_gas_20261110_14",
+      "evidence_gas_20261207_cre"
     ]
   },
   {
@@ -487,7 +505,7 @@
     "type": "issue",
     "name": "Impacts sur les mammifères marins",
     "short_name": "Impacts sur les mammifères marins",
-    "description": "Risque et mesures de protection des mammifères marins pendant le chantier; échouage de mai 2026 sans causalité attribuée à la liaison.",
+    "description": "Impacts sur les mammifères marins : collectif réitère en novembre ses critiques des opérations et invoque des mesures de protection judiciaires ; aucun nouveau constat scientifique ou violation établie.",
     "roles": [
       {
         "label": "Point de vigilance"
@@ -496,12 +514,13 @@
     "categories": [
       "griefs"
     ],
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-07",
     "evidence_ids": [
       "evidence_gas_20261110_17",
       "evidence_gas_20261110_13",
       "evidence_gas_20261110_19",
-      "evidence_gas_20261110_16"
+      "evidence_gas_20261110_16",
+      "evidence_gas_20261207_6"
     ]
   },
   {
@@ -509,7 +528,7 @@
     "type": "entity",
     "name": "Jérôme Rieu",
     "short_name": "Jérôme Rieu",
-    "description": "Jérôme Rieu, délégué régional Sud-Ouest de RTE cité par Vert en octobre 2025, répond aux critiques du tracé landais.",
+    "description": "Jérôme Rieu, délégué régional RTE Sud-Ouest, défend bénéfices économiques et énergétiques attendus. Selon Sud Ouest, explique que l'interconnexion n'aurait pas empêché le blackout ibérique d'avril 2025, mais aurait pu faciliter le rétablissement ; pas garantie d'économies individuelles.",
     "roles": [
       {
         "label": "Porteur / acteur du projet"
@@ -518,9 +537,11 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-07",
     "evidence_ids": [
-      "evidence_gas_20261110_25"
+      "evidence_gas_20261110_25",
+      "evidence_gas_20261207_2",
+      "evidence_gas_20261207_3"
     ]
   },
   {
@@ -585,7 +606,7 @@
     "type": "issue",
     "name": "Respect du droit environnemental",
     "short_name": "Respect du droit environnemental",
-    "description": "Questions de droit environnemental et suivi des prescriptions réglementaires, sans infraction générale établie.",
+    "description": "Respect du droit environnemental : recours historiques de communes et associations ; procédures nouvelles évoquées par Stop THT 40, sans acte de saisine supplémentaire ni décision nouvelle retrouvés.",
     "roles": [
       {
         "label": "Point de vigilance"
@@ -594,10 +615,14 @@
     "categories": [
       "griefs"
     ],
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-07",
     "evidence_ids": [
       "evidence_gas_20261110_13",
-      "evidence_gas_20261110_14"
+      "evidence_gas_20261110_14",
+      "evidence_gas_20261207_6",
+      "evidence_gas_20261207_seignosse",
+      "evidence_gas_20261207_ta",
+      "evidence_gas_20261207_cre"
     ]
   },
   {
@@ -719,7 +744,7 @@
     "type": "entity",
     "name": "Landes Aquitaine Environnement",
     "short_name": "Landes Aquitaine Environnement",
-    "description": "Association citée comme « Landes Aquitaine Environnement » dans l'article de 2024; rapprochement juridique avec Landes Atlantique Environnement non arbitré.",
+    "description": "Landes Aquitaine Environnement, nom retenu dans la notice CRE pour le référé contre la DUP avec SEPANSO Landes. Ne pas fusionner avec Landes Atlantique Environnement faute de confirmation juridique.",
     "roles": [
       {
         "label": "Opposant / critique"
@@ -728,9 +753,10 @@
     "categories": [
       "opposants"
     ],
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-07",
     "evidence_ids": [
-      "evidence_gas_20261110_20"
+      "evidence_gas_20261110_20",
+      "evidence_gas_20261207_cre"
     ]
   },
   {
@@ -738,7 +764,7 @@
     "type": "entity",
     "name": "Conseil d’État",
     "short_name": "Conseil d’État",
-    "description": "Entité documentée dans les relations détaillées transmises.",
+    "description": "Conseil d'État : référés historiques contre DUP ; appel concernant l'autorisation environnementale de Seignosse transmis par CAA Bordeaux le 8 juillet 2025 selon la commune. Le collectif annonce le 8 novembre 2026 une décision attendue, sans référence de dossier précisée ; aucune nouvelle décision retrouvée.",
     "roles": [
       {
         "label": "Institution ou acteur cité"
@@ -747,9 +773,12 @@
     "categories": [
       "context"
     ],
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-07",
     "evidence_ids": [
-      "evidence_gas_20261110_20"
+      "evidence_gas_20261110_20",
+      "evidence_gas_20261207_6",
+      "evidence_gas_20261207_seignosse",
+      "evidence_gas_20261207_cre"
     ]
   },
   {
@@ -957,6 +986,357 @@
     "updated_at": "2026-11-10",
     "evidence_ids": [
       "evidence_gas_20261110_32"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_hitachi",
+    "type": "entity",
+    "name": "Hitachi Energy",
+    "short_name": "Hitachi Energy",
+    "description": "Membre du consortium Hitachi Energy / Vinci chargé des stations selon RTE en mai 2025 ; fabrique les transformateurs de Cubnezais. Aucun soutien autonome au tracé déduit du contrat.",
+    "roles": [
+      {
+        "label": "Prestataire / acteur opérationnel"
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_3",
+      "evidence_gas_20261207_4",
+      "evidence_gas_20261207_rte",
+      "evidence_gas_20261207_rte2025"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_plouvier",
+    "type": "entity",
+    "name": "Thierry Plouvier",
+    "short_name": "Thierry Plouvier",
+    "description": "Président d'Hitachi Energy France selon Sud Ouest ; explique le dimensionnement de deux liaisons de 1 GW et les contraintes de transport. Pas de position politique indépendante.",
+    "roles": [
+      {
+        "label": "Prestataire / acteur opérationnel"
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_3",
+      "evidence_gas_20261207_4"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_geodis",
+    "type": "entity",
+    "name": "Geodis",
+    "short_name": "Geodis",
+    "description": "Prestataire chargé par Hitachi de l'acheminement des transformateurs ; deux ans de préparation selon les reportages. Pas de position sur le tracé déduite.",
+    "roles": [
+      {
+        "label": "Prestataire / acteur opérationnel"
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_2",
+      "evidence_gas_20261207_4"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_lachartre",
+    "type": "entity",
+    "name": "Loïc Lachartre",
+    "short_name": "Loïc Lachartre",
+    "description": "Directeur des projets logistiques de Geodis ; décrit les contraintes techniques et préparation du transport.",
+    "roles": [
+      {
+        "label": "Prestataire / acteur opérationnel"
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_2",
+      "evidence_gas_20261207_4"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_vinci",
+    "type": "entity",
+    "name": "Vinci",
+    "short_name": "Vinci",
+    "description": "Membre du consortium Hitachi Energy / Vinci pour stations de conversion selon RTE ; distinct de Vinci Autoroutes.",
+    "roles": [
+      {
+        "label": "Prestataire / acteur opérationnel"
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_rte2025"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_vinci_autoroutes",
+    "type": "entity",
+    "name": "Vinci Autoroutes",
+    "short_name": "Vinci Autoroutes",
+    "description": "Agents cités dans le reportage Sud Ouest pour l'encadrement de la circulation lors du convoi du 24 novembre. Pas d'avis sur le tracé.",
+    "roles": [
+      {
+        "label": "Rôle institutionnel ou professionnel documenté"
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_4"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_fasset",
+    "type": "entity",
+    "name": "Consortium FASSET",
+    "short_name": "Consortium FASSET",
+    "description": "Consortium chargé de l'installation des câbles souterrains selon RTE le 16 mai 2025 ; aucune position propre sur le tracé.",
+    "roles": [
+      {
+        "label": "Prestataire / acteur opérationnel"
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_rte2025"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_pajot",
+    "type": "entity",
+    "name": "Stéphanie Pajot",
+    "short_name": "Stéphanie Pajot",
+    "description": "Responsable concertation RTE et interlocutrice des riverains pour les convois ; lettre diffusée en novembre 2026, date exacte de publication non confirmée.",
+    "roles": [
+      {
+        "label": "Prestataire / acteur opérationnel"
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_rte"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_arrial",
+    "type": "entity",
+    "name": "Clément Arrial",
+    "short_name": "Clément Arrial",
+    "description": "Armateur des chalutiers Carmalia et Annytia ; décrit les bénéfices économiques de la diversification vers la surveillance maritime. Avis global sur l'interconnexion non établi.",
+    "roles": [
+      {
+        "label": "Rôle institutionnel ou professionnel documenté"
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_5"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_carmalia",
+    "type": "entity",
+    "name": "Carmalia",
+    "short_name": "Carmalia",
+    "description": "Chalutier lorientais affrété pour des missions de surveillance du chantier selon Le Télégramme ; actif opérationnel, pas opinion politique.",
+    "roles": [
+      {
+        "label": "Rôle institutionnel ou professionnel documenté"
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_5"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_annytia",
+    "type": "entity",
+    "name": "Annytia",
+    "short_name": "Annytia",
+    "description": "Chalutier lorientais affrété pour des missions de surveillance du chantier selon Le Télégramme ; actif opérationnel, pas opinion politique.",
+    "roles": [
+      {
+        "label": "Rôle institutionnel ou professionnel documenté"
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_5"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_comites_peches",
+    "type": "entity",
+    "name": "Comités départementaux des pêches (non nommés)",
+    "short_name": "Comités départementaux des pêches (non nommés)",
+    "description": "Organisations citées dans le résumé du Télégramme comme partenaires de l'organisation des missions ; comités exacts non identifiés, pas position collective sur le projet.",
+    "roles": [
+      {
+        "label": "Rôle institutionnel ou professionnel documenté"
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_5"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_seignosse",
+    "type": "entity",
+    "name": "Commune de Seignosse",
+    "short_name": "Commune de Seignosse",
+    "description": "La commune rejette le tracé landais retenu et demande une alternative A63. Recours contre DUP et autorisation environnementale dès 2023–2024 ; appel environnemental transmis au Conseil d'État le 8 juillet 2025. Pas de résultat ultérieur établi.",
+    "roles": [
+      {
+        "label": "Opposition au tracé documentée"
+      }
+    ],
+    "categories": [
+      "opposants"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_seignosse",
+      "evidence_gas_20261207_cre"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_capbreton",
+    "type": "entity",
+    "name": "Commune de Capbreton",
+    "short_name": "Commune de Capbreton",
+    "description": "Requête contre l'autorisation environnementale documentée dans le jugement du 11 juillet 2024 ; rejet selon la page municipale de Seignosse. Aucun appel de Capbreton confirmé dans ce lot.",
+    "roles": [
+      {
+        "label": "Opposition au tracé documentée"
+      }
+    ],
+    "categories": [
+      "opposants"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_ta",
+      "evidence_gas_20261207_seignosse"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_ta_bordeaux",
+    "type": "entity",
+    "name": "Tribunal administratif de Bordeaux",
+    "short_name": "Tribunal administratif de Bordeaux",
+    "description": "Juridiction ayant jugé des recours contre les autorisations du projet le 11 juillet 2024 ; aucune opinion politique imputée.",
+    "roles": [
+      {
+        "label": "Rôle institutionnel ou professionnel documenté"
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_ta",
+      "evidence_gas_20261207_seignosse"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_caa_bordeaux",
+    "type": "entity",
+    "name": "Cour administrative d’appel de Bordeaux",
+    "short_name": "Cour administrative d’appel de Bordeaux",
+    "description": "Selon Seignosse, transmet le dossier d'appel environnemental au Conseil d'État par ordonnance le 8 juillet 2025 ; pas de décision au fond déduite.",
+    "roles": [
+      {
+        "label": "Rôle institutionnel ou professionnel documenté"
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_seignosse"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_cour_europe",
+    "type": "entity",
+    "name": "Cour des comptes européenne",
+    "short_name": "Cour des comptes européenne",
+    "description": "Stop THT 40 annonce le 8 novembre un rendez-vous pour le lendemain. Tenue, ouverture d'audit ou prise de position non confirmées.",
+    "roles": [
+      {
+        "label": "Rôle institutionnel ou professionnel documenté"
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_6"
+    ]
+  },
+  {
+    "id": "entity_gas_20261207_parquet_bayonne",
+    "type": "entity",
+    "name": "Parquet de Bayonne",
+    "short_name": "Parquet de Bayonne",
+    "description": "Procédures évoquées par Stop THT 40 le 8 novembre 2026 ; nature, numéro et suite non confirmés indépendamment.",
+    "roles": [
+      {
+        "label": "Rôle institutionnel ou professionnel documenté"
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "updated_at": "2026-12-07",
+    "evidence_ids": [
+      "evidence_gas_20261207_6"
     ]
   }
 ]

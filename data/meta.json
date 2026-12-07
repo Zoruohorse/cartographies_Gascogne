@@ -1,9 +1,9 @@
 {
   "id": "project_gascogne",
   "title": "Cartographie interactive — Golfe de Gascogne",
-  "subtitle": "Interconnexion France–Espagne 2 × 1 000 MW : avancement global de 70 % (29 octobre 2026), 115 km posés au large de la Biscaye, travaux programmés en 2027 et mise en service prévue en 2028.",
-  "last_updated": "2026-11-10",
-  "data_notice": "Base requalifiée au 10 novembre 2026 à partir de 41 ressources Gascogne.xlsx, sources institutionnelles RTE, Red Eléctrica, INELFE, BEI, CRE, préfecture et presse. Chaque carte/point conservé est appuyé par au moins une source URL qualifiée. Les sources uniquement reproduites dans le tableur sont signalées comme telles. Nématode et cétacés : aucune responsabilité du chantier ne peut être déduite sans preuve.",
+  "subtitle": "Interconnexion France–Espagne 2 × 1 000 MW : 70 % d’avancement annoncé le 29 octobre 2026 ; équipement de Cubnezais, campagnes maritimes 2027, contentieux et mise en service envisagée en 2028.",
+  "last_updated": "2026-12-07",
+  "data_notice": "Actualisé le 7 décembre 2026 : six ressources Excel, dont une reprise historique du taux de 70 %, et six références complémentaires (dont deux sources existantes). Dates de collecte non assimilées à publication ; déclarations du collectif séparées des actes judiciaires ; masse des transformateurs distinguée des convois. Pas de nouvelle décision du Conseil d'État identifiée.",
   "griefs": [
     {
       "title": "🌲 Nématode du pin : hypothèse contestée",
@@ -32,15 +32,21 @@
     },
     {
       "title": "📢 Opposition au tracé landais",
-      "text": "Stop THT 40 critique le contournement terrestre du gouf de Capbreton et les impacts sur les forêts et zones humides; RTE conteste les qualifications les plus fortes et justifie ses choix par les contraintes techniques.",
+      "text": "Stop THT 40 conteste toujours le tracé et déclare poursuivre ses démarches le 8 novembre. Seignosse défend une alternative A63 et documente des recours distincts ; Capbreton a contesté l'autorisation environnementale. Aucun nouveau jugement retrouvé.",
       "evidence_ids": [
         "evidence_gas_20261110_13",
         "evidence_gas_20261110_34",
-        "evidence_gas_20261110_28"
+        "evidence_gas_20261110_28",
+        "evidence_gas_20261207_6",
+        "evidence_gas_20261207_seignosse",
+        "evidence_gas_20261207_ta"
       ],
       "source_ids": [
         "source_0011",
-        "source_0010"
+        "source_0010",
+        "source_gas_20261207_6",
+        "source_gas_20261207_seignosse",
+        "source_gas_20261207_ta"
       ]
     },
     {
@@ -81,26 +87,62 @@
     },
     {
       "title": "🧭 Séquence de construction et échéance",
-      "text": "Les travaux à terre et en mer sont phasés. Les 115 km posés en Biscaye ne représentent pas toute la longueur du projet, qui comprend aussi le Gipuzkoa et les eaux françaises. Les essais et la mise en service restent programmés.",
+      "text": "70 % annoncé le 29 octobre, reprise IndexBox non indépendante. Campagnes biscaïennes distinctes des travaux Gipuzkoa et France. Équipement de Cubnezais et transports reprogrammés, essais puis service 2028 envisagés ; dates des stations à vérifier.",
       "evidence_ids": [
         "evidence_gas_20261110_05",
         "evidence_gas_20261110_07",
         "evidence_gas_20261110_08",
-        "evidence_gas_20261110_12"
+        "evidence_gas_20261110_12",
+        "evidence_gas_20261207_7",
+        "evidence_gas_20261207_3",
+        "evidence_gas_20261207_rte",
+        "evidence_gas_20261207_inelfe"
       ],
       "source_ids": [
         "source_0013",
-        "source_0012"
+        "source_0012",
+        "source_gas_20261207_7",
+        "source_gas_20261207_3",
+        "source_gas_20261207_rte",
+        "source_0018"
       ]
     },
     {
       "title": "🔈 Nuisances de sondages sous-marins et contentieux",
-      "text": "Sud Ouest rapporte en janvier 2025 une décision de la cour d'appel de Pau sur les nuisances sonores des sondages en mer, sans établir l'arrêt général du projet. La portée juridique de la décision est limitée aux mesures rapportées dans cet article.",
+      "text": "Décision relative aux nuisances des sondages rapportée historiquement ; le 8 novembre Stop THT 40 invoque les mesures judiciaires de protection en mer et critique leur respect. Aucun manquement nouveau constaté, ni interdiction générale des travaux établie.",
       "evidence_ids": [
-        "evidence_gas_20261110_29"
+        "evidence_gas_20261110_29",
+        "evidence_gas_20261207_6"
       ],
       "source_ids": [
-        "source_0030"
+        "source_0030",
+        "source_gas_20261207_6"
+      ]
+    },
+    {
+      "title": "⚖️ Contentieux environnemental et démarches européennes",
+      "text": "La commune de Seignosse relate le transfert de son appel environnemental au Conseil d'État le 8 juillet 2025. Stop THT 40 annonce le 8 novembre 2026 une décision attendue et un rendez-vous à la Cour des comptes européenne. Dossiers exacts, tenue du rendez-vous et suites à vérifier ; pas d'audit ni décision nouvelle établis.",
+      "evidence_ids": [
+        "evidence_gas_20261207_6",
+        "evidence_gas_20261207_seignosse",
+        "evidence_gas_20261207_ta",
+        "evidence_gas_20261207_cre"
+      ],
+      "source_ids": [
+        "source_gas_20261207_6",
+        "source_gas_20261207_seignosse",
+        "source_gas_20261207_ta",
+        "source_gas_20261207_cre"
+      ]
+    },
+    {
+      "title": "⚓ Diversification des pêcheurs et surveillance maritime",
+      "text": "Le Télégramme décrit les missions de surveillance du Carmalia et de l'Annytia et la visibilité économique évoquée par leur armateur. Distinguer bénéfices individuels, sécurité des opérations et position globale de la pêche ; pas de soutien unanime ni d'effet net sur criées établi.",
+      "evidence_ids": [
+        "evidence_gas_20261207_5"
+      ],
+      "source_ids": [
+        "source_gas_20261207_5"
       ]
     }
   ],
@@ -115,7 +157,12 @@
     "La CGT critique la sécurité de navires Van Laar, qui dément les allégations ; aucune responsabilité ou violation réglementaire n'est établie.",
     "Les noms Landes Atlantique Environnement et Landes Aquitaine Environnement ne sont pas fusionnés sans confirmation juridique.",
     "Anonymes, homonymes et sources de presse ne sont pas représentés comme acteurs politiques sans preuve explicite.",
-    "Une décision de justice relative aux nuisances de sondages sous-marins ne permet pas d'inférer l'annulation de toutes les autorisations de l'interconnexion."
+    "Une décision de justice relative aux nuisances de sondages sous-marins ne permet pas d'inférer l'annulation de toutes les autorisations de l'interconnexion.",
+    "Contentieux : différencier DUP, autorisation environnementale, occupation temporaire et plaintes pénales ; identifier la décision annoncée par Stop THT 40, sans présumer le résultat.",
+    "Cour des comptes européenne : rendez-vous seulement annoncé pour le 9 novembre par Stop THT 40 ; vérifier tenue, éventuel suivi et compétence avant de conclure à un audit.",
+    "Cubnezais : suivre réception des sept transformateurs, report lié au Rhin et fin de montage ; 315 t par équipement, masses de convois différentes selon sources, calendrier janvier 2027 prévisionnel.",
+    "Pêche : préciser opérateurs, contrats, retombées et modalités de surveillance ; ne pas assimiler affrètement ponctuel à adhésion de toute la filière.",
+    "Calendrier 2028 : RTE vise début 2028, INELFE affiche des échéances de station différentes ; distinguer fin de travaux, essais et ouverture commerciale."
   ],
   "source_descriptions": [
     "Énergies de la Mer : RTE a lancé la pose des câbles d’interconnexion électrique entre la France et l’Espagne — https://www.energiesdelamer.eu/2026/06/02/rte-a-lance-la-pose-des-cables-dinterconnexion-electrique-entre-la-france-et-lespagne-par-le-golfe-de-gascogne/",
@@ -147,9 +194,19 @@
     "Sud Ouest : Chantier RTE dans les Landes : la cour d'appel de Pau confirme les nuisances — https://www.sudouest.fr/landes/capbreton/chantier-rte-dans-les-landes-la-cour-d-appel-de-pau-confirme-les-nuisances-des-sondages-sous-marins-23075672.php",
     "Offshore Energy : Biscay Gulf interconnector 70 percent complete — https://www.offshore-energy.biz/2026/10/30/euro31-billion-spain-france-interconnector-is-70percent-complete",
     "3CS : Station de conversion Golfe de Gascogne, étude mise à la terre — https://www.3cs.fr/defis-releves/station-conversion-golfe-de-gascogne",
-    "Préfecture des Landes : Le nématode du pin détecté à Seignosse : mesures de confinement — https://www.landes.gouv.fr/Actions-de-l-Etat/Agriculture-et-Foret/Foret/Nematode-du-pin/Un-foyer-de-nematode-du-pin-detecte-sur-la-commune-de-Seignosse"
+    "Préfecture des Landes : Le nématode du pin détecté à Seignosse : mesures de confinement — https://www.landes.gouv.fr/Actions-de-l-Etat/Agriculture-et-Foret/Foret/Nematode-du-pin/Un-foyer-de-nematode-du-pin-detecte-sur-la-commune-de-Seignosse",
+    "Document TF1 – convoi exceptionnel transportant un transformateur électrique XXL en Gironde — https://www.tf1info.fr/transports/document-tf1-c-est-enorme-les-images-du-convoi-exceptionnel-transportant-un-transformateur-electrique-xxl-en-gironde-2479806.html",
+    "De la Gironde au Pays basque : une nouvelle ligne électrique à trois milliards d’euros entre la France et l’Espagne — https://www.sudouest.fr/economie/energie/de-la-gironde-au-pays-basque-une-nouvelle-ligne-electrique-a-trois-milliards-d-euros-entre-la-france-et-l-espagne-31678036.php",
+    "A 10 coupée, un colis de 315 tonnes : près de Bordeaux, les dessous d’un convoi très exceptionnel — https://www.sudouest.fr/gironde/reignac/a-10-coupee-un-colis-de-315-tonnes-pres-de-bordeaux-les-dessous-d-un-convoi-tres-exceptionnel-31663809.php",
+    "La nouvelle vie des chalutiers bretons dans la surveillance de câbles sous-marins — https://www.letelegramme.fr/morbihan/lorient-56100/au-moins-je-sais-a-quoi-men-tenir-pour-quatre-mois-la-nouvelle-vie-des-chalutiers-bretons-dans-la-surveillance-de-cables-sous-marins-7157364.php",
+    "Communication sur le Conseil d’État et la poursuite des procédures — https://www.facebook.com/permalink.php?story_fbid=pfbid03rEDP74NmuKwrNsXmzpbJncQbsHLXnc5XuY4eTSxTbbnTavxtDT1We2ftUuBh9Uhl&id=100068298828282",
+    "L’interconnexion du golfe de Gascogne atteint 70 % d’achèvement — https://www.indexbox.io/fr/blog/biscay-gulf-interconnector-reaches-70-completion/",
+    "Lettre aux riverains – nouvelles livraisons de transformateurs — https://assets.rte-france.com/prod/public/2026-11/2026-11-19-info-travau-transport-2.pdf",
+    "Projet d’interconnexion électrique (THT) : toutes les informations — https://www.seignosse.fr/article/projet-dinterconnexion-electrique-tht-toutes-les-informations-0",
+    "Jugement du 11 juillet 2024, n° 2400534 — https://justice.pappers.fr/decision/002fd64c15258f522f23c33cf25bae8f3c399d95",
+    "L’énergie du droit n°71 – référés contre la DUP Golfe de Gascogne — https://www.cre.fr/actualites/toute-lactualite/l-energie-du-droit-numero-71.html"
   ],
-  "cutoff_date": "2026-11-10",
+  "cutoff_date": "2026-12-07",
   "vigilance_evidence_ids": [
     [
       "evidence_gas_20261110_05",
@@ -190,6 +247,27 @@
     ],
     [
       "evidence_gas_20261110_29"
+    ],
+    [
+      "evidence_gas_20261207_6",
+      "evidence_gas_20261207_seignosse",
+      "evidence_gas_20261207_ta",
+      "evidence_gas_20261207_cre"
+    ],
+    [
+      "evidence_gas_20261207_6"
+    ],
+    [
+      "evidence_gas_20261207_2",
+      "evidence_gas_20261207_4",
+      "evidence_gas_20261207_rte"
+    ],
+    [
+      "evidence_gas_20261207_5"
+    ],
+    [
+      "evidence_gas_20261207_3",
+      "evidence_gas_20261207_inelfe"
     ]
   ]
 }

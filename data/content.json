@@ -1,6 +1,6 @@
 {
-  "project_status": "Avancement global 70 % annoncé au 29 octobre 2026. Pose de deux tronçons marins au large de la Biscaye (65 + 50 km) et lancement de la pose terrestre Gatika–Lemoiz (13 km). Travaux complémentaires en France et au Gipuzkoa prévus en 2027. Mise en service visée début 2028.",
-  "project_summary": "Deux liaisons à courant continu de 1 000 MW chacune entre Cubnezais et Gatika, sur environ 400 km, dont près de 300 km en mer. Le chantier fait l'objet de contestations territoriales et environnementales; le CNPN avait donné un avis défavorable consultatif en 2022, avant l'obtention de la DUP en 2023.",
+  "project_status": "Au 7 décembre : 70 % d'avancement global annoncé le 29 octobre (aucun nouveau taux). Livraisons des transformateurs de Cubnezais en cours, missions de surveillance de pêcheurs rapportées. Travaux complémentaires en mer en 2027 ; mise en service visée en 2028, dates des stations et essais distinctes. Contentieux en cours selon collectif et commune, pas de nouvelle décision retrouvée.",
+  "project_summary": "Deux liaisons HVDC de 1 GW entre Cubnezais et Gatika, environ 400 km dont 300 en mer. Enjeu industriel, logistique et maritime ; opposition au tracé landais et contentieux environnementaux. Le projet distinct Landes de Gascogne n'est pas assimilé à l'interconnexion.",
   "fact_sheet": [
     {
       "id": "gascogne_fact_001",
@@ -15,9 +15,12 @@
       "id": "gascogne_fact_002",
       "label": "Capacité d'échange franco-espagnole",
       "value": "2 800 → 5 000 MW",
-      "qualifier": "Capacité cumulée des interconnexions entre les deux pays, pas seulement du nouveau câble.",
+      "qualifier": "Capacité cumulée selon INELFE (2,8 → 5 GW). Sud Ouest rapporte aussi 2,5 → 5 GW ; périmètre initial non précisé, chiffres non harmonisés. Deux liaisons nominales de 1 GW distinctes.",
       "evidence_ids": [
-        "evidence_gas_20261110_04"
+        "evidence_gas_20261110_04",
+        "evidence_gas_20261207_3",
+        "evidence_gas_20261207_4",
+        "evidence_gas_20261207_inelfe"
       ]
     },
     {
@@ -61,9 +64,11 @@
       "id": "gascogne_fact_007",
       "label": "Budget de référence régulatoire 2023",
       "value": "2,85 Md€ + 0,25 Md€ de risque",
-      "qualifier": "Ne pas confondre estimation, provision et montant réellement dépensé.",
+      "qualifier": "Référence régulatoire 2023 ; presse arrondit à environ 3 Md€ en novembre. Aucun budget réalisé ni nouvelle décision régulatoire de révision établi.",
       "evidence_ids": [
-        "evidence_gas_20261110_03"
+        "evidence_gas_20261110_03",
+        "evidence_gas_20261207_3",
+        "evidence_gas_20261207_4"
       ]
     },
     {
@@ -80,9 +85,12 @@
       "id": "gascogne_fact_009",
       "label": "Mise en service prévisionnelle",
       "value": "Début 2028",
-      "qualifier": "Échéance RTE non acquise, soumise à la fin des travaux et aux essais.",
+      "qualifier": "RTE vise début 2028 ; presse indique 2028 après essais. INELFE affiche des travaux de Gatika jusqu'au T4 2028, calendrier distinct non réconcilié. Aucune date ferme.",
       "evidence_ids": [
-        "evidence_gas_20261110_12"
+        "evidence_gas_20261110_12",
+        "evidence_gas_20261207_3",
+        "evidence_gas_20261207_4",
+        "evidence_gas_20261207_inelfe"
       ]
     },
     {
@@ -92,6 +100,36 @@
       "qualifier": "Suppression future annoncée de deux anciennes lignes aériennes entre Gatika et Lemoiz ; ne constitue pas un chantier achevé.",
       "evidence_ids": [
         "evidence_gas_20261110_09"
+      ]
+    },
+    {
+      "id": "gascogne_fact_20261207_transfo",
+      "label": "Transformateurs de Cubnezais",
+      "value": "7 × 315 t (environ)",
+      "qualifier": "RTE confirme deux livraisons en juillet et une reprogrammation des autres. 386 t pour un convoi dans la lettre RTE, environ 500 t pour celui rapporté par Sud Ouest ; TF1 attribue 500 t au transformateur, non retenu comme poids unitaire.",
+      "evidence_ids": [
+        "evidence_gas_20261207_2",
+        "evidence_gas_20261207_4",
+        "evidence_gas_20261207_rte"
+      ]
+    },
+    {
+      "id": "gascogne_fact_20261207_peche",
+      "label": "Diversification des chalutiers",
+      "value": "2 navires lorientais ; 9 prêts pour missions futures selon presse",
+      "qualifier": "Succèdent à six navires de Loctudy ; visibilité à quatre mois selon l'armateur. Aucun décompte exhaustif ni montant garanti publié.",
+      "evidence_ids": [
+        "evidence_gas_20261207_5"
+      ]
+    },
+    {
+      "id": "gascogne_fact_20261207_contentieux",
+      "label": "Contentieux environnemental de Seignosse",
+      "value": "Transfert au Conseil d’État le 8 juillet 2025",
+      "qualifier": "Selon commune ; l'annonce du collectif le 8 novembre 2026 ne permet pas d'identifier le dossier exact ni une décision nouvelle.",
+      "evidence_ids": [
+        "evidence_gas_20261207_6",
+        "evidence_gas_20261207_seignosse"
       ]
     }
   ],
@@ -153,6 +191,29 @@
       ]
     },
     {
+      "id": "gascogne_milestone_20261207_seignosse",
+      "date": "2023-11-21",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Recours de Seignosse contre la DUP",
+      "details": "Dépôt annoncé par la commune ; procédure distincte du recours environnemental.",
+      "evidence_ids": [
+        "evidence_gas_20261207_seignosse"
+      ]
+    },
+    {
+      "id": "gascogne_milestone_20261207_ta",
+      "date": "2024-07-11",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Jugements du tribunal administratif de Bordeaux",
+      "details": "Rejet des requêtes de communes et associations rapporté par Seignosse ; jugement Capbreton identifié.",
+      "evidence_ids": [
+        "evidence_gas_20261207_seignosse",
+        "evidence_gas_20261207_ta"
+      ]
+    },
+    {
       "id": "gascogne_milestone_006",
       "date": "2025-05-16",
       "period_precision": "day",
@@ -173,6 +234,17 @@
       "details": "Annonce de prêts à hauteur de 1,6 Md€, dont 1,2 Md€ de premières tranches signées.",
       "evidence_ids": [
         "evidence_gas_20261110_02"
+      ]
+    },
+    {
+      "id": "gascogne_milestone_20261207_caa",
+      "date": "2025-07-08",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Transfert de l’appel environnemental au Conseil d’État",
+      "details": "Ordonnance de la CAA Bordeaux selon Seignosse ; aucune décision ultérieure identifiée.",
+      "evidence_ids": [
+        "evidence_gas_20261207_seignosse"
       ]
     },
     {
@@ -217,6 +289,28 @@
       "details": "Préfecture, RTE, élus et associations discutent des mesures et contrôles en mer.",
       "evidence_ids": [
         "evidence_gas_20261110_17"
+      ]
+    },
+    {
+      "id": "gascogne_milestone_20261207_tr1",
+      "date": "2026-07-10",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Premier transformateur livré à Cubnezais",
+      "details": "Date confirmée par lettre RTE.",
+      "evidence_ids": [
+        "evidence_gas_20261207_rte"
+      ]
+    },
+    {
+      "id": "gascogne_milestone_20261207_tr2",
+      "date": "2026-07-21",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Deuxième transformateur livré à Cubnezais",
+      "details": "Date confirmée par lettre RTE ; autres livraisons reportées par bas niveau du Rhin.",
+      "evidence_ids": [
+        "evidence_gas_20261207_rte"
       ]
     },
     {
@@ -267,6 +361,53 @@
       ]
     },
     {
+      "id": "gascogne_milestone_20261207_stop",
+      "date": "2026-11-08",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Stop THT 40 annonce la poursuite des procédures",
+      "details": "Décision du Conseil d'État attendue et rendez-vous européen annoncé ; aucun résultat confirmé.",
+      "evidence_ids": [
+        "evidence_gas_20261207_6"
+      ]
+    },
+    {
+      "id": "gascogne_milestone_20261207_convoi",
+      "date": "2026-11-24",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Convoi exceptionnel vers Cubnezais",
+      "details": "Sud Ouest rapporte un transport de transformateur de 315 t ; total roulant environ 500 t selon le reportage.",
+      "evidence_ids": [
+        "evidence_gas_20261207_3",
+        "evidence_gas_20261207_4"
+      ]
+    },
+    {
+      "id": "gascogne_milestone_20261207_tf1",
+      "date": "2026-12-03",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Reportage TF1 sur les livraisons de transformateurs",
+      "details": "Sept équipements prévus, trois restant à acheminer selon le reportage ; pas confirmation d'un décompte final.",
+      "evidence_ids": [
+        "evidence_gas_20261207_2",
+        "evidence_gas_20261207_rte"
+      ]
+    },
+    {
+      "id": "gascogne_milestone_20261207_transports",
+      "date": "2027-01-01",
+      "period_precision": "month",
+      "status": "forecast",
+      "title": "Fin des livraisons envisagée en janvier 2027",
+      "details": "Calendrier indicatif sous conditions ; pas réception des sept transformateurs attestée.",
+      "evidence_ids": [
+        "evidence_gas_20261207_4",
+        "evidence_gas_20261207_rte"
+      ]
+    },
+    {
       "id": "gascogne_milestone_016",
       "date": "2027-02-01",
       "period_precision": "month",
@@ -302,5 +443,5 @@
     }
   ],
   "methodology": "Chronologie datée par les preuves indépendantes du corpus. Dates sans précision exacte conservées avec précision month/year, sans faire passer un début de mois pour la date réelle. Les allégations du collectif, les déclarations de RTE, les actes administratifs et les décisions de justice sont distingués.",
-  "last_updated": "2026-11-10"
+  "last_updated": "2026-12-07"
 }

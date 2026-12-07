@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-07",
+  "workbook": "MAJ - 07-12-2026 - Gascogne(1).xlsx",
+  "sha256": "8151c77b5a44136902c4890d41b581f4a97809a87e778451c14b3177076fabba",
+  "resources_reviewed": 6,
+  "before": {
+    "entities": 50,
+    "claims": 15,
+    "evidence": 37,
+    "relations": 67,
+    "sources": 30,
+    "dated": 37,
+    "undated": 5,
+    "milestones": 18,
+    "facts": 10,
+    "griefs": 8,
+    "vigilance": 11
+  },
+  "after": {
+    "entities": 68,
+    "claims": 19,
+    "evidence": 49,
+    "relations": 100,
+    "sources": 40,
+    "dated": 50,
+    "undated": 10,
+    "milestones": 27,
+    "facts": 13,
+    "griefs": 10,
+    "vigilance": 16
+  },
+  "review": [
+    {
+      "excel_row": 2,
+      "title": "Document TF1 – convoi exceptionnel transportant un transformateur électrique XXL en Gironde",
+      "url": "https://www.tf1info.fr/transports/document-tf1-c-est-enorme-les-images-du-convoi-exceptionnel-transportant-un-transformateur-electrique-xxl-en-gironde-2479806.html",
+      "source_id": "source_gas_20261207_2",
+      "evidence_id": "evidence_gas_20261207_2",
+      "disposition": "nouvelle référence",
+      "verification": "xlsx_et_reproduction_indexee",
+      "summary": "Reportage publié le 3 décembre. Loïc Lachartre (Geodis) explique deux ans de préparation logistique ; Jérôme Rieu défend les bénéfices économiques attendus de l'interconnexion. Sept transformateurs prévus ; trois encore à acheminer selon le reportage. TF1 attribue 500 tonnes au transformateur, contrairement à la lettre RTE (315 t par équipement) et au reportage Sud Ouest (environ 500 t pour le convoi). Aucun effet tarifaire individuel garanti."
+    },
+    {
+      "excel_row": 3,
+      "title": "De la Gironde au Pays basque : une nouvelle ligne électrique à trois milliards d’euros entre la France et l’Espagne",
+      "url": "https://www.sudouest.fr/economie/energie/de-la-gironde-au-pays-basque-une-nouvelle-ligne-electrique-a-trois-milliards-d-euros-entre-la-france-et-l-espagne-31678036.php",
+      "source_id": "source_gas_20261207_3",
+      "evidence_id": "evidence_gas_20261207_3",
+      "disposition": "nouvelle référence",
+      "verification": "texte_xlsx",
+      "summary": "Jérôme Rieu présente les bénéfices du projet et explique qu'il n'aurait pas évité le blackout ibérique d'avril 2025, mais aurait potentiellement accéléré le rétablissement. Thierry Plouvier, président d'Hitachi Energy France, explique le dimensionnement des équipements pour deux liaisons de 1 GW. Fin de chantier envisagée été 2027, longue phase de tests puis service 2028 ; budget arrondi 3 Md€, capacité initiale 2,5 GW dans cet article, contre 2,8 GW dans la référence INELFE. Date du convoi citée : 24 novembre."
+    },
+    {
+      "excel_row": 4,
+      "title": "A 10 coupée, un colis de 315 tonnes : près de Bordeaux, les dessous d’un convoi très exceptionnel",
+      "url": "https://www.sudouest.fr/gironde/reignac/a-10-coupee-un-colis-de-315-tonnes-pres-de-bordeaux-les-dessous-d-un-convoi-tres-exceptionnel-31663809.php",
+      "source_id": "source_gas_20261207_4",
+      "evidence_id": "evidence_gas_20261207_4",
+      "disposition": "nouvelle référence",
+      "verification": "texte_xlsx_date_indexee",
+      "summary": "Le reportage décrit un convoi le 24 novembre, équipement de 315 t et ensemble roulant d'environ 500 t, avec adaptation des infrastructures routières. Hitachi confie la logistique à Geodis ; Loïc Lachartre décrit le transport depuis Bad Honnef. Des agents de Vinci Autoroutes et gendarmes interviennent pour la circulation. D'autres livraisons attendues début 2027, pas réception des sept équipements constatée."
+    },
+    {
+      "excel_row": 5,
+      "title": "La nouvelle vie des chalutiers bretons dans la surveillance de câbles sous-marins",
+      "url": "https://www.letelegramme.fr/morbihan/lorient-56100/au-moins-je-sais-a-quoi-men-tenir-pour-quatre-mois-la-nouvelle-vie-des-chalutiers-bretons-dans-la-surveillance-de-cables-sous-marins-7157364.php",
+      "source_id": "source_gas_20261207_5",
+      "evidence_id": "evidence_gas_20261207_5",
+      "disposition": "nouvelle référence",
+      "verification": "resume_xlsx_et_reprise_Mer_et_Marine_indexee",
+      "summary": "Depuis l'été 2026 selon le résumé, six navires de Loctudy puis les chalutiers lorientais Carmalia et Annytia assurent des missions de surveillance. Leur armateur Clément Arrial explique l'intérêt d'un chiffre d'affaires garanti et d'une visibilité à quatre mois. Neuf navires prêts pour des missions futures selon l'article ; collaboration avec comités départementaux des pêches et dispersion entre ports pour limiter l'incidence sur les criées. Pas pouvoir de police, soutien de toute la filière ou montant contractuel établi. Date précise de publication non confirmée."
+    },
+    {
+      "excel_row": 6,
+      "title": "Communication sur le Conseil d’État et la poursuite des procédures",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid03rEDP74NmuKwrNsXmzpbJncQbsHLXnc5XuY4eTSxTbbnTavxtDT1We2ftUuBh9Uhl&id=100068298828282",
+      "source_id": "source_gas_20261207_6",
+      "evidence_id": "evidence_gas_20261207_6",
+      "disposition": "nouvelle référence",
+      "verification": "publication_sociale_reproduite_xlsx_non_reouverte",
+      "summary": "Le collectif annonce une décision attendue du Conseil d'État, critique l'argument de travaux presque achevés qu'il attribue à RTE, évoque des procédures au parquet de Bayonne et au TA de Bordeaux, ainsi qu'un rendez-vous prévu le 9 novembre avec la Cour des comptes européenne. Déclarations attribuées au collectif ; pas de décision nouvelle, tenue du rendez-vous, audit ouvert, constat de manquement ou acte de procédure supplémentaire vérifié. Référence aux protections en mer ordonnées par les juridictions de Bayonne et Pau : ne pas en déduire une interdiction générale du chantier."
+    },
+    {
+      "excel_row": 7,
+      "title": "L’interconnexion du golfe de Gascogne atteint 70 % d’achèvement",
+      "url": "https://www.indexbox.io/fr/blog/biscay-gulf-interconnector-reaches-70-completion/",
+      "source_id": "source_gas_20261207_7",
+      "evidence_id": "evidence_gas_20261207_7",
+      "disposition": "reprise d'une annonce historique, non indépendante",
+      "verification": "texte_xlsx_reprise_Offshore_Energy",
+      "summary": "Reprise d'Offshore Energy du 30 octobre et de l'annonce Red Eléctrica du 29 octobre déjà qualifiées : 70 % d'avancement global, 65 + 50 km en Biscaye, 13 km terrestres espagnols, montage électromécanique à Gatika. Les travaux en Gipuzkoa et France se poursuivent en 2027 ; la formulation « tous les câbles » ne porte que sur la section biscaïenne, pas toute la route maritime. Aucun nouveau taux d'avancement de novembre."
+    },
+    {
+      "excel_row": null,
+      "title": "Lettre aux riverains – nouvelles livraisons de transformateurs",
+      "url": "https://assets.rte-france.com/prod/public/2026-11/2026-11-19-info-travau-transport-2.pdf",
+      "source_id": "source_gas_20261207_rte",
+      "evidence_id": "evidence_gas_20261207_rte",
+      "disposition": "nouvelle référence",
+      "verification": "pdf_officiel_2_pages_relues",
+      "summary": "Sept transformateurs d'environ 315 t chacun ; convoi décrit dans la lettre à 386 t au total, différent du périmètre d'environ 500 t décrit par Sud Ouest. Deux livrés les 10 et 21 juillet. Les autres ont été reportés en raison du niveau exceptionnellement bas du Rhin ; reprogrammation annoncée entre novembre et fin janvier 2027, sous réserves. Stéphanie Pajot est responsable concertation, interlocutrice pour les convois. Date de document non imprimée, URL datée du 19 novembre ; pas de confirmation de toutes les livraisons prévues."
+    },
+    {
+      "excel_row": null,
+      "title": "Projet d’interconnexion électrique (THT) : toutes les informations",
+      "url": "https://www.seignosse.fr/article/projet-dinterconnexion-electrique-tht-toutes-les-informations-0",
+      "source_id": "source_gas_20261207_seignosse",
+      "evidence_id": "evidence_gas_20261207_seignosse",
+      "disposition": "nouvelle référence",
+      "verification": "page_municipale_relue",
+      "summary": "La commune s'oppose au tracé et demande une alternative le long de l'A63 ; détaille ses recours contre DUP, autorisation environnementale et occupation temporaire. Recours contre autorisation environnementale le 19 janvier 2024, rejet le 11 juillet 2024 selon la commune, appel en août 2024, transfert de la CAA Bordeaux au Conseil d'État le 8 juillet 2025 ; clôture d'instruction annoncée le 10 novembre 2025. Aucun jugement ultérieur trouvé. La page relate aussi les requêtes de Capbreton et associations rejetées en juillet 2024. Date de dernière actualisation non précisée."
+    },
+    {
+      "excel_row": null,
+      "title": "Jugement du 11 juillet 2024, n° 2400534",
+      "url": "https://justice.pappers.fr/decision/002fd64c15258f522f23c33cf25bae8f3c399d95",
+      "source_id": "source_gas_20261207_ta",
+      "evidence_id": "evidence_gas_20261207_ta",
+      "disposition": "nouvelle référence",
+      "verification": "decision_indexee",
+      "summary": "Jugement concernant la requête de Capbreton contre l'autorisation environnementale. Le texte indexé indique les arguments de la commune et de RTE sur le tracé et la procédure ; rejet rapporté par Seignosse. Ne pas inférer que Capbreton participe à un appel ultérieur sans acte propre."
+    },
+    {
+      "excel_row": null,
+      "title": "L’énergie du droit n°71 – référés contre la DUP Golfe de Gascogne",
+      "url": "https://www.cre.fr/actualites/toute-lactualite/l-energie-du-droit-numero-71.html",
+      "source_id": "source_gas_20261207_cre",
+      "evidence_id": "evidence_gas_20261207_cre",
+      "disposition": "nouvelle référence",
+      "verification": "notice_juridique_indexee",
+      "summary": "La CRE identifie deux requêtes de référé-suspension contre la DUP du 22 septembre 2023 : commune de Seignosse et, séparément, Fédération Sepanso Landes et Landes Aquitaine Environnement. Procédure distincte du contentieux environnemental et des plaintes contre X."
+    },
+    {
+      "excel_row": null,
+      "title": "Première pierre de la station de conversion de Cubnezais",
+      "url": "https://www.rte-france.com/actualites/interconnexion-electrique-france-espagne-golfe-gascogne-franchit-nouvelle-etape-pose",
+      "source_id": "source_0026",
+      "evidence_id": "evidence_gas_20261207_rte2025",
+      "disposition": "source existante, preuve complétée",
+      "verification": "source_officielle_deja_referencee_verifiee",
+      "summary": "RTE identifie Hitachi Energy / Vinci comme consortium des stations et FASSET pour câbles souterrains. Contrats historiques ; ne pas confondre Vinci (consortium des stations) et Vinci Autoroutes (gestion de circulation)."
+    },
+    {
+      "excel_row": null,
+      "title": "Interconnexion électrique par le Golfe de Gascogne",
+      "url": "https://www.inelfe.eu/fr/projets/golfe-de-gascogne",
+      "source_id": "source_0018",
+      "evidence_id": "evidence_gas_20261207_inelfe",
+      "disposition": "source existante, preuve complétée",
+      "verification": "source_officielle_deja_referencee_verifiee",
+      "summary": "Page projet consultée : capacité 2 800 à 5 000 MW, deux liaisons 1 GW, calendrier affiché des stations distinct, dont Gatika jusqu'au T4 2028 et Cubnezais T1 2028. Ces dates ne sont pas nécessairement celles de l'exploitation ; RTE indique début 2028. Ne pas harmoniser arbitrairement."
+    }
+  ],
+  "newEntities": [
+    {
+      "id": "entity_gas_20261207_hitachi",
+      "name": "Hitachi Energy",
+      "stance": "unknown",
+      "scope": "direct",
+      "date": "2025-05-16"
+    },
+    {
+      "id": "entity_gas_20261207_plouvier",
+      "name": "Thierry Plouvier",
+      "stance": "unknown",
+      "scope": "direct",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "entity_gas_20261207_geodis",
+      "name": "Geodis",
+      "stance": "unknown",
+      "scope": "direct",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "entity_gas_20261207_lachartre",
+      "name": "Loïc Lachartre",
+      "stance": "unknown",
+      "scope": "direct",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "entity_gas_20261207_vinci",
+      "name": "Vinci",
+      "stance": "unknown",
+      "scope": "direct",
+      "date": "2025-05-16"
+    },
+    {
+      "id": "entity_gas_20261207_vinci_autoroutes",
+      "name": "Vinci Autoroutes",
+      "stance": "unknown",
+      "scope": "direct",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "entity_gas_20261207_fasset",
+      "name": "Consortium FASSET",
+      "stance": "unknown",
+      "scope": "direct",
+      "date": "2025-05-16"
+    },
+    {
+      "id": "entity_gas_20261207_pajot",
+      "name": "Stéphanie Pajot",
+      "stance": "unknown",
+      "scope": "direct",
+      "date": null
+    },
+    {
+      "id": "entity_gas_20261207_arrial",
+      "name": "Clément Arrial",
+      "stance": "unknown",
+      "scope": "direct",
+      "date": null
+    },
+    {
+      "id": "entity_gas_20261207_carmalia",
+      "name": "Carmalia",
+      "stance": "unknown",
+      "scope": "context",
+      "date": null
+    },
+    {
+      "id": "entity_gas_20261207_annytia",
+      "name": "Annytia",
+      "stance": "unknown",
+      "scope": "context",
+      "date": null
+    },
+    {
+      "id": "entity_gas_20261207_comites_peches",
+      "name": "Comités départementaux des pêches (non nommés)",
+      "stance": "unknown",
+      "scope": "context",
+      "date": null
+    },
+    {
+      "id": "entity_gas_20261207_seignosse",
+      "name": "Commune de Seignosse",
+      "stance": "opposed",
+      "scope": "direct",
+      "date": "2023-11-21"
+    },
+    {
+      "id": "entity_gas_20261207_capbreton",
+      "name": "Commune de Capbreton",
+      "stance": "opposed",
+      "scope": "direct",
+      "date": "2024-07-11"
+    },
+    {
+      "id": "entity_gas_20261207_ta_bordeaux",
+      "name": "Tribunal administratif de Bordeaux",
+      "stance": "unknown",
+      "scope": "direct",
+      "date": "2024-07-11"
+    },
+    {
+      "id": "entity_gas_20261207_caa_bordeaux",
+      "name": "Cour administrative d’appel de Bordeaux",
+      "stance": "unknown",
+      "scope": "direct",
+      "date": "2025-07-08"
+    },
+    {
+      "id": "entity_gas_20261207_cour_europe",
+      "name": "Cour des comptes européenne",
+      "stance": "unknown",
+      "scope": "context",
+      "date": "2026-11-08"
+    },
+    {
+      "id": "entity_gas_20261207_parquet_bayonne",
+      "name": "Parquet de Bayonne",
+      "stance": "unknown",
+      "scope": "context",
+      "date": "2026-11-08"
+    }
+  ],
+  "updatedEntities": [
+    "entity_0001",
+    "entity_0002",
+    "entity_0003",
+    "entity_0009",
+    "entity_0029",
+    "entity_0057",
+    "entity_0056",
+    "entity_0011",
+    "entity_0027",
+    "entity_0036"
+  ],
+  "limitations": [
+    "Deux sources Sud Ouest exploitées depuis le classeur ; date exacte ligne 3, 5 et 7 non confirmée. TF1 vérifié via reproduction indexée ; résumé Télégramme corroboré partiellement via reprise Mer et Marine indexée, pas texte intégral relu.",
+    "Publication Facebook reproduite dans le fichier, non rouverte ; assertions procédurales attribuées, aucune nouvelle décision du Conseil d'État ni rendez-vous européen tenu vérifié.",
+    "IndexBox reprend le taux historique, non actualisation ; source primaire déjà dans le référentiel.",
+    "Lettre RTE relue sur deux pages ; 315 t par transformateur, poids total des convois distinct ; calendrier reprogrammé ne prouve pas livraison effective. Pas de données personnelles de contact recopiées.",
+    "Seignosse et Capbreton ajoutées rétrospectivement ; jugement Capbreton consulté via index, résultat rapporté par Seignosse, pas inférence de recours conjoint ultérieur.",
+    "Navires et comités non nommés classés comme actifs ou agrégat contextuels exclus du graphique via is_aggregate ; aucune opinion politique déduite. Autres dates inconnues conservées non datées.",
+    "Contrôles structurels JavaScript exécutés ; validateur Python renforcé non exécuté ; rendu navigateur et déploiement non testés."
+  ]
+}

@@ -6,14 +6,19 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "RTE porte la partie française, défend officiellement les bénéfices énergétiques du projet et poursuit les travaux.",
+    "summary": "RTE, coporteur français, poursuit l'équipement de Cubnezais et les travaux terrestres et maritimes. Sept transformateurs de 315 t prévus ; deux livrés en juillet, autres convois reprogrammés après niveau bas du Rhin. Mise en service annoncée début 2028, sous réserve essais ; divergences de calendrier avec la page INELFE à vérifier.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
       "evidence_gas_20261110_01",
-      "evidence_gas_20261110_10"
+      "evidence_gas_20261110_10",
+      "evidence_gas_20261207_2",
+      "evidence_gas_20261207_3",
+      "evidence_gas_20261207_4",
+      "evidence_gas_20261207_rte",
+      "evidence_gas_20261207_inelfe"
     ],
-    "updated_at": "2026-11-10"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0002",
@@ -22,14 +27,16 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "Red Eléctrica coproduit la liaison et annonce les phases de chantier en Espagne.",
+    "summary": "Red Eléctrica coporte le projet ; 70 % d'avancement global annoncé le 29 octobre, deux campagnes biscaïennes 65 + 50 km achevées, 13 km terrestres en cours. Reprise IndexBox sans actualisation du taux.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
       "evidence_gas_20261110_01",
-      "evidence_gas_20261110_05"
+      "evidence_gas_20261110_05",
+      "evidence_gas_20261207_7",
+      "evidence_gas_20261207_inelfe"
     ],
-    "updated_at": "2026-11-10"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0003",
@@ -38,14 +45,17 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "INELFE est la coentreprise de portage opérationnel du projet.",
+    "summary": "INELFE, coentreprise RTE–Red Eléctrica, pilote le projet. Hitachi Energy / Vinci pour stations, FASSET pour câbles terrestres, NKT et Prysmian pour câbles marins. Deux liaisons de 1 GW ; calendrier des stations à distinguer de l'exploitation.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
       "evidence_gas_20261110_01",
-      "evidence_gas_20261110_33"
+      "evidence_gas_20261110_33",
+      "evidence_gas_20261207_rte2025",
+      "evidence_gas_20261207_inelfe",
+      "evidence_gas_20261207_7"
     ],
-    "updated_at": "2026-11-10"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0004",
@@ -85,14 +95,15 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "opposed",
-    "summary": "Stop THT 40 conteste le tracé retenu dans les Landes et demande sa réévaluation; opposition au tracé actuel, pas nécessairement au principe de l'interconnexion.",
+    "summary": "Stop THT 40 maintient son opposition au tracé. Le 8 novembre, le collectif déclare attendre une décision du Conseil d'État et poursuivre ses démarches devant le parquet de Bayonne et le TA de Bordeaux. Rendez-vous Cour des comptes européenne annoncé pour le 9 novembre ; tenue et ouverture d'enquête non établies. Critique attribuée au collectif, pas constat juridictionnel.",
     "certainty": "high",
     "status": "reported",
     "evidence_ids": [
       "evidence_gas_20261110_13",
-      "evidence_gas_20261110_34"
+      "evidence_gas_20261110_34",
+      "evidence_gas_20261207_6"
     ],
-    "updated_at": "2026-11-10"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0010",
@@ -118,13 +129,14 @@
     "topic": "position_globale",
     "status": "reported",
     "value": "opposed",
-    "summary": "SEPANSO 40 a engagé des démarches contestataires et contentieuses sur le tracé et l'environnement; ne pas inférer une preuve de pollution.",
+    "summary": "SEPANSO Landes : démarches contentieuses contre le tracé, notamment référé contre DUP avec Landes Aquitaine Environnement identifié par la CRE ; plainte et nématode distincts, pas causalité démontrée.",
     "certainty": "high",
     "evidence_ids": [
       "evidence_gas_20261110_14",
-      "evidence_gas_20261110_20"
+      "evidence_gas_20261110_20",
+      "evidence_gas_20261207_cre"
     ],
-    "updated_at": "2026-11-10"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0011",
@@ -232,5 +244,68 @@
       "evidence_gas_20261110_21"
     ],
     "updated_at": "2026-11-10"
+  },
+  {
+    "id": "claim_gas_20261207_entity_0029",
+    "subject_id": "entity_0029",
+    "project_id": "project_gascogne",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "favorable",
+    "summary": "Jérôme Rieu, délégué régional RTE Sud-Ouest, défend bénéfices économiques et énergétiques attendus. Selon Sud Ouest, explique que l'interconnexion n'aurait pas empêché le blackout ibérique d'avril 2025, mais aurait pu faciliter le rétablissement ; pas garantie d'économies individuelles.",
+    "certainty": "high",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_gas_20261207_2",
+      "evidence_gas_20261207_3"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_gas_20261207_entity_0056",
+    "subject_id": "entity_0056",
+    "project_id": "project_gascogne",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Landes Aquitaine Environnement, nom retenu dans la notice CRE pour le référé contre la DUP avec SEPANSO Landes. Ne pas fusionner avec Landes Atlantique Environnement faute de confirmation juridique.",
+    "certainty": "high",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_gas_20261207_cre"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_gas_20261207_seignosse",
+    "subject_id": "entity_gas_20261207_seignosse",
+    "project_id": "project_gascogne",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "La commune rejette le tracé landais retenu et demande une alternative A63. Recours contre DUP et autorisation environnementale dès 2023–2024 ; appel environnemental transmis au Conseil d'État le 8 juillet 2025. Pas de résultat ultérieur établi.",
+    "certainty": "high",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_gas_20261207_seignosse",
+      "evidence_gas_20261207_cre"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_gas_20261207_capbreton",
+    "subject_id": "entity_gas_20261207_capbreton",
+    "project_id": "project_gascogne",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Requête contre l'autorisation environnementale documentée dans le jugement du 11 juillet 2024 ; rejet selon la page municipale de Seignosse. Aucun appel de Capbreton confirmé dans ce lot.",
+    "certainty": "high",
+    "status": "reported",
+    "evidence_ids": [
+      "evidence_gas_20261207_ta",
+      "evidence_gas_20261207_seignosse"
+    ],
+    "updated_at": "2026-12-07"
   }
 ]
